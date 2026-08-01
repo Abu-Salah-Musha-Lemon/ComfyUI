@@ -6,7 +6,7 @@ Two self-contained Google Colab notebooks for running ComfyUI with ACE-Step 1.5 
 
 | File | When to use |
 |---|---|
-| `ComfyUI_Colab_Setup_Audio_updated.ipynb` | ✅ **Default choice.** Use this when Colab assigns you a free T4 GPU runtime. |
+| `ComfyUI_Colab_Setup_Audio_GPU.ipynb` | ✅ **Default choice.** Use this when Colab assigns you a free T4 GPU runtime. |
 | `ComfyUI_Colab_Setup_Audio_CPU.ipynb` | Use when your GPU quota has run out, you just want to test the setup/workflow, or you're on a machine with no GPU at all. **Much slower** — not meant for real generation work. |
 
 ---
