@@ -19,7 +19,7 @@ Final lyrics and audio files
 File integrity hashes
 Software and AI licensing information
 Creation timeline and provenance
-Repository Structure
+Repository Structure<br>
 PROJECT-NAME/
 │
 ├── README.md
