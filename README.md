@@ -1,8 +1,8 @@
 # ComfyUI Ultimate Colab Setup
 
-A complete, one-click Google Colab environment for running [ComfyUI](https://github.com/comfyanonymous/ComfyUI) with state-of-the-art AI models for **image**, **video**, and **audio** generation — organized so you only download what you actually need.
+A collection of Google Colab notebooks for setting up [ComfyUI](https://github.com/comfyanonymous/ComfyUI) and downloading selected **image**, **video**, and **audio** models. Choose the notebook that matches the task and runtime you want.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](#quick-start-guide)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Abu-Salah-Musha-Lemon/ComfyUI/blob/develop/ComfyUI_Colab_Setup_v2.ipynb)
 ![License](https://img.shields.io/badge/license-varies%20by%20model-lightgrey)
 ![ComfyUI](https://img.shields.io/badge/ComfyUI-Compatible-blue)
 ![Platform](https://img.shields.io/badge/platform-Google%20Colab-orange)
@@ -35,9 +35,9 @@ A complete, one-click Google Colab environment for running [ComfyUI](https://git
 ✅ WAN, LTX Video, Hunyuan Video, and Allegro integration
 ✅ Audio generation support (music + voice)
 ✅ Automatic dependency management
-✅ Workflow installation
+✅ Workflow guidance and built-in ComfyUI examples
 ✅ Beginner-friendly, form-based cell UI
-✅ Every model download is isolated in its own cell — run only what you need
+✅ Model downloads can be selected from notebook cells — run only the models you need
 
 ---
 
@@ -54,46 +54,27 @@ A complete, one-click Google Colab environment for running [ComfyUI](https://git
 
 ## Quick Start Guide
 
-1. **Mount Google Drive** — persists your models between Colab sessions so you don't re-download after every disconnect.
-2. **Install ComfyUI** — clones and sets up the ComfyUI environment.
-3. **Install required custom nodes** — ComfyUI Manager plus any model-specific nodes (e.g. `ComfyUI-GGUF` for quantized video models).
-4. **Download your preferred models** — every model lives in its own cell; enable only the ones you need via the checkbox/comment toggle.
-5. **Launch ComfyUI** — starts the server and gives you a public URL (via Cloudflare tunnel) to open the interface.
+1. **Choose a notebook** from the list below for image, video, or audio work, and select its GPU or CPU version where available.
+2. **Run setup cells in order.** Enable Google Drive persistence in the setup cell if you want models or outputs to survive a Colab reset.
+3. **Install custom nodes only when needed** by the model or workflow you plan to use.
+4. **Run the model download cells you need.** Some notebooks group several downloads in one cell; check before using “Run all.”
+5. **Run the launch cell** to start ComfyUI. Notebooks that use Cloudflare print a temporary public URL; anyone with that link can access the instance.
 
 > New to ComfyUI? Start with **SDXL** (image) and **ACE-Step** (audio) — both are ✅ Stable and 🆓 Colab Free Friendly, so you'll get working results on the free tier before committing disk space to heavier models.
 
 ---
 
-## Notebook Structure
+## Available Notebooks
 
-```
-1. Environment Setup
-2. Google Drive Integration
-3. ComfyUI Installation
-4. Custom Nodes
-5. Essential Dependencies
-6. Image Models
-   ├── FLUX
-   ├── SDXL
-   ├── SD 1.5
-   ├── Pony
-   ├── ControlNet
-   ├── LoRA
-   └── Upscalers
-7. Video Models
-   ├── WAN
-   ├── LTX Video
-   ├── Hunyuan Video
-   └── Allegro
-8. Audio Models
-   ├── ACE-Step (Music)
-   ├── Music Models
-   └── Voice Models
-9. Workflows
-10. Troubleshooting
-11. Disk Cleanup
-12. Optional Features
-```
+The repository contains separate notebooks rather than one notebook with every setup path:
+
+- `ComfyUI_Colab_Setup_v2.ipynb` — general setup with image, video, and audio model sections.
+- `ComfyUI_Colab_Setup_Image.ipynb` and `ComfyUI_Colab_Setup_Video.ipynb` — focused image and video setups.
+- `ComfyUI_Colab_Setup_Audio.ipynb` — general audio setup.
+- `Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb` and `Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb` — ACE-Step and voice/TTS setup for GPU and CPU runtimes.
+- `Audio/ComfyUI_ACE_Step_1.5_Turbo_EN.ipynb` and `Audio/ComfyUI_ACE_Step_1.5_Turbo_Only.ipynb` — focused ACE-Step workflows.
+
+Follow the section order shown inside the notebook you choose. The available cells and model options differ between notebooks.
 
 ---
 
@@ -182,7 +163,7 @@ A complete, one-click Google Colab environment for running [ComfyUI](https://git
 - Confirm you're signed into the correct Google account if models appear "missing" after mounting.
 
 ### Model Download Failures
-- Re-run the cell — `wget -c` resumes partial downloads rather than restarting them.
+- Re-run the download cell. The shared downloader writes to a temporary `.part` file, validates the result, and removes a failed temporary file; a retry starts the download again.
 - Check the Hugging Face repo hasn't renamed/moved the file (repos are occasionally reorganized).
 - Gated repos (some Civitai/HF models) may require an API token — see that model's cell notes.
 
@@ -203,7 +184,7 @@ Run the disk usage check cell periodically (`!df -h` / directory size breakdown)
 
 - **Google Drive persistence** — keep models across sessions (`USE_GOOGLE_DRIVE = True`)
 - **Cloudflare tunnel launch** — get a shareable public URL for your ComfyUI instance
-- **Workflow templates** — pre-built JSON workflows for each supported model family
+- **Workflow guidance** — use ComfyUI's built-in examples and the workflow notes in the relevant notebook
 - **Per-model toggle cells** — enable/disable individual files instead of running a giant block
 
 ---

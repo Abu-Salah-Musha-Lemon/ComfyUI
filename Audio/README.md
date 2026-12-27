@@ -27,7 +27,7 @@ Two self-contained Google Colab notebooks for running ComfyUI with ACE-Step 1.5 
 
 ## 🎵 ACE-Step 1.5 — What Each Option Gives You
 
-Every Option is a **fully self-contained, standalone cell** — no shared functions and no dependency on any other cell. Whichever Option you need, run just that one cell and every required file downloads automatically.
+Each Option cell downloads that option's required model files and does not depend on another Option cell. It does depend on the earlier Environment Setup and model-configuration cells, which define `WORKSPACE` and `_model_args`. Run those setup cells first, then run only the Option you want.
 
 | Option | Diffusion Model | Size | Type |
 |---|---|---|---|
@@ -58,7 +58,7 @@ If a file is already on disk (e.g. VAE, or the same encoder from another Option)
 ## 🚀 Launch & Tunnel (Section 8)
 
 - ComfyUI runs **in the background** (non-blocking) — after running the launch cell, you can still freely run other cells (model download/delete) while it's running.
-- The Cloudflare Tunnel URL is found by polling a log file (60-second timeout) — it never hangs; on failure it shows a clear error plus the log tail.
+- The Cloudflare Tunnel URL is found by polling a log file with a 60-second timeout. If startup fails, the cell reports the log path; inspect it with `!tail -n 40 /content/cloudflared.log` or `!tail -n 40 /content/comfyui.log`.
 - After downloading/deleting a model, ComfyUI **doesn't need a restart** — just click the 🔄 refresh icon on the Loader node in the browser; the link stays the same.
 - Section 8b has a **Status/Stop** cell — check whether it's running, or stop it.
 
@@ -77,7 +77,7 @@ If a file is already on disk (e.g. VAE, or the same encoder from another Option)
 
 | Issue | Cause / Fix |
 |---|---|
-| Files missing after "Run All" | Intentional — only run the Option cell you actually need, don't use Run All |
-| No deploy link appears | Run the Status cell in Section 8b to check, or re-run the launch cell — it now has a timeout and won't hang |
+| “Run all” starts several large downloads | Expected: all enabled Option cells run. Run setup, then only the Option cell you need. |
+| No deploy link appears | Run the Status cell in Section 8b and inspect the log paths printed by the launch cell. You can then retry the launch cell. |
 | New model not showing in ComfyUI | Click the 🔄 refresh icon on the Loader node, or reload the page |
 | OOM / CUDA out of memory | Switch from an XL model (Option 2/3/4) back to Option 1 (Turbo) |
