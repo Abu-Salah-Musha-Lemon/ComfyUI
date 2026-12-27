@@ -1,0 +1,2795 @@
+{
+  "schema_version": 1,
+  "source_commit": "88eb845e6aa871d2e7c0d090dafec6d2913ff2d3",
+  "models": {
+    "7f04dc5ef1c5e0acbfed": {
+      "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/split_files/diffusion_models/acestep_v1.5_turbo.safetensors",
+      "destination": "models/diffusion_models/acestep_v1.5_turbo.safetensors"
+    },
+    "68de634202f427bb8fb2": {
+      "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/split_files/vae/ace_1.5_vae.safetensors",
+      "destination": "models/vae/ace_1.5_vae.safetensors"
+    },
+    "3cff68fa04d46f4fab48": {
+      "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/split_files/text_encoders/qwen_0.6b_ace15.safetensors",
+      "destination": "models/text_encoders/qwen_0.6b_ace15.safetensors"
+    },
+    "bb960b71a40f2bdedf4b": {
+      "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/split_files/text_encoders/qwen_1.7b_ace15.safetensors",
+      "destination": "models/text_encoders/qwen_1.7b_ace15.safetensors"
+    },
+    "fb2bd4b57fee7add7ce9": {
+      "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/split_files/text_encoders/qwen_4b_ace15.safetensors",
+      "destination": "models/text_encoders/qwen_4b_ace15.safetensors"
+    },
+    "66294d76f359b53ddd2b": {
+      "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/split_files/diffusion_models/acestep_v1.5_xl_turbo_bf16.safetensors",
+      "destination": "models/diffusion_models/acestep_v1.5_xl_turbo_bf16.safetensors"
+    },
+    "6bc9a98b30765be1547f": {
+      "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/split_files/diffusion_models/acestep_v1.5_xl_base_bf16.safetensors",
+      "destination": "models/diffusion_models/acestep_v1.5_xl_base_bf16.safetensors"
+    },
+    "e162fc913a340d7a828b": {
+      "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/split_files/diffusion_models/acestep_v1.5_xl_sft_bf16.safetensors",
+      "destination": "models/diffusion_models/acestep_v1.5_xl_sft_bf16.safetensors"
+    },
+    "48ec72bd8bbbc1e68d50": {
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/sd_xl_base_1.0.safetensors",
+      "destination": "models/checkpoints/sd_xl_base_1.0.safetensors"
+    },
+    "248080cc5af670e10ba4": {
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0/resolve/main/sd_xl_refiner_1.0.safetensors",
+      "destination": "models/checkpoints/sd_xl_refiner_1.0.safetensors"
+    },
+    "0a2a3bae212816e84370": {
+      "url": "https://huggingface.co/comfyanonymous/clip_vision_g/resolve/main/clip_vision_g.safetensors",
+      "destination": "models/clip_vision/clip_vision_g.safetensors"
+    },
+    "5d3863f8ec412156b4ec": {
+      "url": "https://huggingface.co/runwayml/stable-diffusion-v1-5/resolve/main/v1-5-pruned-emaonly.ckpt",
+      "destination": "models/checkpoints/v1-5-pruned-emaonly.ckpt"
+    },
+    "a8b89317a2f394ddcdda": {
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-2-1-base/resolve/main/v2-1_512-ema-pruned.safetensors",
+      "destination": "models/checkpoints/v2-1_512-ema-pruned.safetensors"
+    },
+    "85f9465a72808962672e": {
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-2-1/resolve/main/v2-1_768-ema-pruned.safetensors",
+      "destination": "models/checkpoints/v2-1_768-ema-pruned.safetensors"
+    },
+    "42a169ada9acf46c03e9": {
+      "url": "https://huggingface.co/WarriorMama777/OrangeMixs/resolve/main/Models/AbyssOrangeMix2/AbyssOrangeMix2_hard.safetensors",
+      "destination": "models/checkpoints/AbyssOrangeMix2_hard.safetensors"
+    },
+    "ba01abd2c2223224a189": {
+      "url": "https://huggingface.co/WarriorMama777/OrangeMixs/resolve/main/Models/AbyssOrangeMix3/AOM3A1_orangemixs.safetensors",
+      "destination": "models/checkpoints/AOM3A1_orangemixs.safetensors"
+    },
+    "720834218aedca9e8e46": {
+      "url": "https://huggingface.co/WarriorMama777/OrangeMixs/resolve/main/Models/AbyssOrangeMix3/AOM3A3_orangemixs.safetensors",
+      "destination": "models/checkpoints/AOM3A3_orangemixs.safetensors"
+    },
+    "d99e4252ec16a65b5cb0": {
+      "url": "https://huggingface.co/Linaqruf/anything-v3.0/resolve/main/anything-v3-fp16-pruned.safetensors",
+      "destination": "models/checkpoints/anything-v3-fp16-pruned.safetensors"
+    },
+    "5597804735081b67e5b5": {
+      "url": "https://huggingface.co/waifu-diffusion/wd-1-5-beta3/resolve/main/wd-illusion-fp16.safetensors",
+      "destination": "models/checkpoints/wd-illusion-fp16.safetensors"
+    },
+    "0249520d45015b514774": {
+      "url": "https://huggingface.co/comfyanonymous/illuminatiDiffusionV1_v11_unCLIP/resolve/main/illuminatiDiffusionV1_v11-unclip-h-fp16.safetensors",
+      "destination": "models/checkpoints/illuminatiDiffusionV1_v11-unclip-h-fp16.safetensors"
+    },
+    "10aeb6f1c820b6a2f752": {
+      "url": "https://huggingface.co/comfyanonymous/wd-1.5-beta2_unCLIP/resolve/main/wd-1-5-beta2-aesthetic-unclip-h-fp16.safetensors",
+      "destination": "models/checkpoints/wd-1-5-beta2-aesthetic-unclip-h-fp16.safetensors"
+    },
+    "6145a42aecebd0efb60e": {
+      "url": "https://huggingface.co/stabilityai/sd-vae-ft-mse-original/resolve/main/vae-ft-mse-840000-ema-pruned.safetensors",
+      "destination": "models/vae/vae-ft-mse-840000-ema-pruned.safetensors"
+    },
+    "08df93e6d93f32f96716": {
+      "url": "https://huggingface.co/WarriorMama777/OrangeMixs/resolve/main/VAEs/orangemix.vae.pt",
+      "destination": "models/vae/orangemix.vae.pt"
+    },
+    "3e3be7bfc41b0a189f91": {
+      "url": "https://huggingface.co/hakurei/waifu-diffusion-v1-4/resolve/main/vae/kl-f8-anime2.ckpt",
+      "destination": "models/vae/kl-f8-anime2.ckpt"
+    },
+    "4ed4f7404e769f7a1c9f": {
+      "url": "https://civitai.com/api/download/models/10350",
+      "destination": "models/loras/theovercomer8sContrastFix_sd21768.safetensors"
+    },
+    "c87cfa1fd4e5b3b46cfe": {
+      "url": "https://civitai.com/api/download/models/10638",
+      "destination": "models/loras/theovercomer8sContrastFix_sd15.safetensors"
+    },
+    "ba6c599c34e15cde3e85": {
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/sd_xl_offset_example-lora_1.0.safetensors",
+      "destination": "models/loras/sd_xl_offset_example-lora_1.0.safetensors"
+    },
+    "11e2455952f502bea9fb": {
+      "url": "https://huggingface.co/TencentARC/T2I-Adapter/resolve/main/models/t2iadapter_depth_sd14v1.pth",
+      "destination": "models/controlnet/t2iadapter_depth_sd14v1.pth"
+    },
+    "b665b2294cdb16b89d00": {
+      "url": "https://huggingface.co/TencentARC/T2I-Adapter/resolve/main/models/t2iadapter_seg_sd14v1.pth",
+      "destination": "models/controlnet/t2iadapter_seg_sd14v1.pth"
+    },
+    "37dc7fdf2a33dbed46ed": {
+      "url": "https://huggingface.co/TencentARC/T2I-Adapter/resolve/main/models/t2iadapter_sketch_sd14v1.pth",
+      "destination": "models/controlnet/t2iadapter_sketch_sd14v1.pth"
+    },
+    "b4dc8222127bf121256e": {
+      "url": "https://huggingface.co/TencentARC/T2I-Adapter/resolve/main/models/t2iadapter_keypose_sd14v1.pth",
+      "destination": "models/controlnet/t2iadapter_keypose_sd14v1.pth"
+    },
+    "edfc7fc36a5fe26815d9": {
+      "url": "https://huggingface.co/TencentARC/T2I-Adapter/resolve/main/models/t2iadapter_openpose_sd14v1.pth",
+      "destination": "models/controlnet/t2iadapter_openpose_sd14v1.pth"
+    },
+    "60c4eb2d5d36fdf57b63": {
+      "url": "https://huggingface.co/TencentARC/T2I-Adapter/resolve/main/models/t2iadapter_color_sd14v1.pth",
+      "destination": "models/controlnet/t2iadapter_color_sd14v1.pth"
+    },
+    "3516ba9d2275e8b81519": {
+      "url": "https://huggingface.co/TencentARC/T2I-Adapter/resolve/main/models/t2iadapter_canny_sd14v1.pth",
+      "destination": "models/controlnet/t2iadapter_canny_sd14v1.pth"
+    },
+    "8f26396a3868530c7f1e": {
+      "url": "https://huggingface.co/TencentARC/T2I-Adapter/resolve/main/models/t2iadapter_style_sd14v1.pth",
+      "destination": "models/style_models/t2iadapter_style_sd14v1.pth"
+    },
+    "fd8a839bb049d5356d7d": {
+      "url": "https://huggingface.co/openai/clip-vit-large-patch14/resolve/main/pytorch_model.bin",
+      "destination": "models/clip_vision/clip_vit14.bin"
+    },
+    "965d062e0bbaa4b358fc": {
+      "url": "https://huggingface.co/comfyanonymous/ControlNet-v1-1_fp16_safetensors/resolve/main/control_v11e_sd15_ip2p_fp16.safetensors",
+      "destination": "models/controlnet/control_v11e_sd15_ip2p_fp16.safetensors"
+    },
+    "121d4d73e3e1ec8ae959": {
+      "url": "https://huggingface.co/comfyanonymous/ControlNet-v1-1_fp16_safetensors/resolve/main/control_v11e_sd15_shuffle_fp16.safetensors",
+      "destination": "models/controlnet/control_v11e_sd15_shuffle_fp16.safetensors"
+    },
+    "01ba7e736a7efd7d8056": {
+      "url": "https://huggingface.co/comfyanonymous/ControlNet-v1-1_fp16_safetensors/resolve/main/control_v11p_sd15_canny_fp16.safetensors",
+      "destination": "models/controlnet/control_v11p_sd15_canny_fp16.safetensors"
+    },
+    "8c15198f954eac3095cd": {
+      "url": "https://huggingface.co/comfyanonymous/ControlNet-v1-1_fp16_safetensors/resolve/main/control_v11f1p_sd15_depth_fp16.safetensors",
+      "destination": "models/controlnet/control_v11f1p_sd15_depth_fp16.safetensors"
+    },
+    "9affa996e720466391f6": {
+      "url": "https://huggingface.co/comfyanonymous/ControlNet-v1-1_fp16_safetensors/resolve/main/control_v11p_sd15_inpaint_fp16.safetensors",
+      "destination": "models/controlnet/control_v11p_sd15_inpaint_fp16.safetensors"
+    },
+    "68be6db7a480d7712253": {
+      "url": "https://huggingface.co/comfyanonymous/ControlNet-v1-1_fp16_safetensors/resolve/main/control_v11p_sd15_lineart_fp16.safetensors",
+      "destination": "models/controlnet/control_v11p_sd15_lineart_fp16.safetensors"
+    },
+    "38906b1c71fc85b452b4": {
+      "url": "https://huggingface.co/comfyanonymous/ControlNet-v1-1_fp16_safetensors/resolve/main/control_v11p_sd15_mlsd_fp16.safetensors",
+      "destination": "models/controlnet/control_v11p_sd15_mlsd_fp16.safetensors"
+    },
+    "4a9ee3ef1c7865857d59": {
+      "url": "https://huggingface.co/comfyanonymous/ControlNet-v1-1_fp16_safetensors/resolve/main/control_v11p_sd15_normalbae_fp16.safetensors",
+      "destination": "models/controlnet/control_v11p_sd15_normalbae_fp16.safetensors"
+    },
+    "0022c7a44193d587c60a": {
+      "url": "https://huggingface.co/comfyanonymous/ControlNet-v1-1_fp16_safetensors/resolve/main/control_v11p_sd15_openpose_fp16.safetensors",
+      "destination": "models/controlnet/control_v11p_sd15_openpose_fp16.safetensors"
+    },
+    "a0a885868fa1fbad1290": {
+      "url": "https://huggingface.co/comfyanonymous/ControlNet-v1-1_fp16_safetensors/resolve/main/control_v11p_sd15_scribble_fp16.safetensors",
+      "destination": "models/controlnet/control_v11p_sd15_scribble_fp16.safetensors"
+    },
+    "a43045fc6116e8fccd3d": {
+      "url": "https://huggingface.co/comfyanonymous/ControlNet-v1-1_fp16_safetensors/resolve/main/control_v11p_sd15_seg_fp16.safetensors",
+      "destination": "models/controlnet/control_v11p_sd15_seg_fp16.safetensors"
+    },
+    "58bd321c1e3346a51e20": {
+      "url": "https://huggingface.co/comfyanonymous/ControlNet-v1-1_fp16_safetensors/resolve/main/control_v11p_sd15_softedge_fp16.safetensors",
+      "destination": "models/controlnet/control_v11p_sd15_softedge_fp16.safetensors"
+    },
+    "48f67ba7878cced7d59f": {
+      "url": "https://huggingface.co/comfyanonymous/ControlNet-v1-1_fp16_safetensors/resolve/main/control_v11p_sd15s2_lineart_anime_fp16.safetensors",
+      "destination": "models/controlnet/control_v11p_sd15s2_lineart_anime_fp16.safetensors"
+    },
+    "414fc645bca97ef9959d": {
+      "url": "https://huggingface.co/comfyanonymous/ControlNet-v1-1_fp16_safetensors/resolve/main/control_v11u_sd15_tile_fp16.safetensors",
+      "destination": "models/controlnet/control_v11u_sd15_tile_fp16.safetensors"
+    },
+    "61cdae072dd20e73e3fa": {
+      "url": "https://huggingface.co/stabilityai/control-lora/resolve/main/control-LoRAs-rank256/control-lora-canny-rank256.safetensors",
+      "destination": "models/controlnet/control-lora-canny-rank256.safetensors"
+    },
+    "52cbdd6a1209d640a725": {
+      "url": "https://huggingface.co/stabilityai/control-lora/resolve/main/control-LoRAs-rank256/control-lora-depth-rank256.safetensors",
+      "destination": "models/controlnet/control-lora-depth-rank256.safetensors"
+    },
+    "e0b624113ecd575ea033": {
+      "url": "https://huggingface.co/stabilityai/control-lora/resolve/main/control-LoRAs-rank256/control-lora-recolor-rank256.safetensors",
+      "destination": "models/controlnet/control-lora-recolor-rank256.safetensors"
+    },
+    "f331116cef935d136beb": {
+      "url": "https://huggingface.co/stabilityai/control-lora/resolve/main/control-LoRAs-rank256/control-lora-sketch-rank256.safetensors",
+      "destination": "models/controlnet/control-lora-sketch-rank256.safetensors"
+    },
+    "6ce21508926155a8b46c": {
+      "url": "https://huggingface.co/comfyanonymous/GLIGEN_pruned_safetensors/resolve/main/gligen_sd14_textbox_pruned_fp16.safetensors",
+      "destination": "models/gligen/gligen_sd14_textbox_pruned_fp16.safetensors"
+    },
+    "fcfa7c67db1e45987358": {
+      "url": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth",
+      "destination": "models/upscale_models/RealESRGAN_x4plus.pth"
+    },
+    "8135eda765ddf7f24509": {
+      "url": "https://huggingface.co/sberbank-ai/Real-ESRGAN/resolve/main/RealESRGAN_x2.pth",
+      "destination": "models/upscale_models/RealESRGAN_x2.pth"
+    },
+    "9e31e68ccc3c1e008450": {
+      "url": "https://huggingface.co/sberbank-ai/Real-ESRGAN/resolve/main/RealESRGAN_x4.pth",
+      "destination": "models/upscale_models/RealESRGAN_x4.pth"
+    },
+    "83f0a9e35013022dd49b": {
+      "url": "https://huggingface.co/Comfy-Org/flux1-schnell/resolve/main/flux1-schnell-fp8.safetensors",
+      "destination": "models/checkpoints/flux-schnell-fp8.safetensors"
+    },
+    "a20657ae35bd703ddd5b": {
+      "url": "https://huggingface.co/Lykon/DreamShaper/resolve/main/DreamShaper_8_pruned.safetensors",
+      "destination": "models/checkpoints/DreamShaper_8_pruned.safetensors"
+    },
+    "ac1f604c6823e75659a9": {
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/sd_xl_base_1.0.safetensors",
+      "destination": "models/checkpoints/sdxl-base.safetensors"
+    },
+    "3c4d7870bcf2072e8992": {
+      "url": "https://huggingface.co/SG161222/RealVisXL_V5.0/resolve/main/RealVisXL_V5.0.safetensors",
+      "destination": "models/checkpoints/realvisxl.safetensors"
+    },
+    "b24c4884bb81f35cd4ad": {
+      "url": "https://huggingface.co/RunDiffusion/Juggernaut-XL-v9/resolve/main/Juggernaut-XL_v9_RunDiffusionPhoto_v2.safetensors",
+      "destination": "models/checkpoints/juggernautxl.safetensors"
+    },
+    "b9739c772f7edcd89987": {
+      "url": "https://huggingface.co/Lykon/DreamShaperXL1_0/resolve/main/DreamShaperXL1_0.safetensors",
+      "destination": "models/checkpoints/dreamshaperxl.safetensors"
+    },
+    "62efd3375f82d4d0eb22": {
+      "url": "https://huggingface.co/playgroundai/playground-v2.5-1024px-aesthetic/resolve/main/playground-v2.5.safetensors",
+      "destination": "models/checkpoints/playground-v25.safetensors"
+    },
+    "da6fec47e7772b254693": {
+      "url": "https://huggingface.co/ByteDance/SDXL-Lightning/resolve/main/sdxl_lightning_8step.safetensors",
+      "destination": "models/checkpoints/sdxl-lightning-8step.safetensors"
+    },
+    "2cf00baa8a41e2586e9d": {
+      "url": "https://huggingface.co/emilianJR/epiCRealismXL/resolve/main/epicrealismxl.safetensors",
+      "destination": "models/checkpoints/epicrealismxl.safetensors"
+    },
+    "6d5931fb1c538278dd10": {
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0/resolve/main/sd_xl_refiner_1.0.safetensors",
+      "destination": "models/checkpoints/sdxl-refiner.safetensors"
+    },
+    "5b78d96304820124cb95": {
+      "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/diffusion_models/z_image_turbo_bf16.safetensors",
+      "destination": "models/diffusion_models/z_image_turbo_bf16.safetensors"
+    },
+    "5e3fdfe8dc36272e1175": {
+      "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/text_encoders/qwen_3_4b.safetensors",
+      "destination": "models/text_encoders/qwen_3_4b.safetensors"
+    },
+    "cf666eff76bbf698b64e": {
+      "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors",
+      "destination": "models/vae/ae.safetensors"
+    },
+    "5c73937fdd07d7810e86": {
+      "url": "https://huggingface.co/Comfy-Org/ERNIE-Image/resolve/main/diffusion_models/ernie-image.safetensors",
+      "destination": "models/diffusion_models/ernie-image.safetensors"
+    },
+    "505ea0b04b2ae0c0277e": {
+      "url": "https://huggingface.co/Comfy-Org/ERNIE-Image/resolve/main/text_encoders/ministral-3-3b.safetensors",
+      "destination": "models/text_encoders/ministral-3-3b.safetensors"
+    },
+    "4ed5d18cfe3ba0167b24": {
+      "url": "https://huggingface.co/Comfy-Org/ERNIE-Image/resolve/main/text_encoders/ernie-image-prompt-enhancer.safetensors",
+      "destination": "models/text_encoders/ernie-image-prompt-enhancer.safetensors"
+    },
+    "72739ab47d0a5b742768": {
+      "url": "https://huggingface.co/Comfy-Org/ERNIE-Image/resolve/main/vae/flux2-vae.safetensors",
+      "destination": "models/vae/flux2-vae.safetensors"
+    },
+    "64b648cd13d105a8948b": {
+      "url": "https://huggingface.co/Winnougan/Z-Image-Base-Turbo-INT8-Convrot/resolve/main/z_image_turbo_int8_convrot.safetensors",
+      "destination": "models/diffusion_models/z_image_turbo_int8_convrot.safetensors"
+    },
+    "55e0cbac11a6ccf67710": {
+      "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/text_encoders/qwen_3_4b_fp8_mixed.safetensors",
+      "destination": "models/text_encoders/qwen_3_4b_fp8_mixed.safetensors"
+    },
+    "0a132eb8de617d4bdcc9": {
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors",
+      "destination": "models/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors"
+    },
+    "0a884f5a9e4afe791244": {
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "destination": "models/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors"
+    },
+    "20cb093994f1acee6e19": {
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan2.2_vae.safetensors",
+      "destination": "models/vae/wan2.2_vae.safetensors"
+    },
+    "6eb311d304a526ea209f": {
+      "url": "https://huggingface.co/unsloth/LTX-2.3-GGUF/resolve/main/ltx-2.3-22b-dev-Q3_K_S.gguf",
+      "destination": "models/diffusion_models/ltx-2.3-22b-dev-Q3_K_S.gguf"
+    },
+    "b2cb8a953bcc628f771b": {
+      "url": "https://huggingface.co/unsloth/LTX-2.3-GGUF/resolve/main/vae/ltx-2.3-22b-dev_video_vae.safetensors",
+      "destination": "models/vae/ltx-2.3-22b-dev_video_vae.safetensors"
+    },
+    "b89930b6aefba1b0e8eb": {
+      "url": "https://huggingface.co/unsloth/LTX-2.3-GGUF/resolve/main/vae/ltx-2.3-22b-dev_audio_vae.safetensors",
+      "destination": "models/vae/ltx-2.3-22b-dev_audio_vae.safetensors"
+    },
+    "912e5c1939c792811c50": {
+      "url": "https://huggingface.co/unsloth/LTX-2.3-GGUF/resolve/main/text_encoders/ltx-2.3-22b-dev_embeddings_connectors.safetensors",
+      "destination": "models/text_encoders/ltx-2.3-22b-dev_embeddings_connectors.safetensors"
+    },
+    "ee5a3b6613db3d25d051": {
+      "url": "https://huggingface.co/unsloth/gemma-3-12b-it-qat-GGUF/resolve/main/gemma-3-12b-it-qat-UD-Q4_K_XL.gguf",
+      "destination": "models/text_encoders/gemma-3-12b-it-qat-UD-Q4_K_XL.gguf"
+    },
+    "133bdb27e4b5ac6eb0b6": {
+      "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/diffusion_models/hunyuanvideo1.5_720p_t2v_fp16.safetensors",
+      "destination": "models/diffusion_models/hunyuanvideo1.5_720p_t2v_fp16.safetensors"
+    },
+    "767759adef700e8dab76": {
+      "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors",
+      "destination": "models/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors"
+    },
+    "1fbd49424d73b64860f6": {
+      "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/text_encoders/byt5_small_glyphxl_fp16.safetensors",
+      "destination": "models/text_encoders/byt5_small_glyphxl_fp16.safetensors"
+    },
+    "5fb7f086815bc39334ef": {
+      "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/vae/hunyuanvideo15_vae_fp16.safetensors",
+      "destination": "models/vae/hunyuanvideo15_vae_fp16.safetensors"
+    }
+  },
+  "references": [
+    {
+      "model_id": "7f04dc5ef1c5e0acbfed",
+      "notebook": "Audio/ComfyUI_ACE_Step_1.5_Turbo_EN __protocol http2.ipynb",
+      "cell_index": 18,
+      "line": 12,
+      "original_destination": "models/diffusion_models/acestep_v1.5_turbo.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 4.46
+    },
+    {
+      "model_id": "68de634202f427bb8fb2",
+      "notebook": "Audio/ComfyUI_ACE_Step_1.5_Turbo_EN __protocol http2.ipynb",
+      "cell_index": 18,
+      "line": 13,
+      "original_destination": "models/vae/ace_1.5_vae.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 0.31
+    },
+    {
+      "model_id": "3cff68fa04d46f4fab48",
+      "notebook": "Audio/ComfyUI_ACE_Step_1.5_Turbo_EN __protocol http2.ipynb",
+      "cell_index": 18,
+      "line": 14,
+      "original_destination": "models/text_encoders/qwen_0.6b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 1.11
+    },
+    {
+      "model_id": "bb960b71a40f2bdedf4b",
+      "notebook": "Audio/ComfyUI_ACE_Step_1.5_Turbo_EN __protocol http2.ipynb",
+      "cell_index": 18,
+      "line": 18,
+      "original_destination": "models/text_encoders/qwen_1.7b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 3.4
+    },
+    {
+      "model_id": "fb2bd4b57fee7add7ce9",
+      "notebook": "Audio/ComfyUI_ACE_Step_1.5_Turbo_EN __protocol http2.ipynb",
+      "cell_index": 18,
+      "line": 20,
+      "original_destination": "models/text_encoders/qwen_4b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 7.8
+    },
+    {
+      "model_id": "7f04dc5ef1c5e0acbfed",
+      "notebook": "Audio/ComfyUI_ACE_Step_1.5_Turbo_EN.ipynb",
+      "cell_index": 18,
+      "line": 12,
+      "original_destination": "models/diffusion_models/acestep_v1.5_turbo.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 4.46
+    },
+    {
+      "model_id": "68de634202f427bb8fb2",
+      "notebook": "Audio/ComfyUI_ACE_Step_1.5_Turbo_EN.ipynb",
+      "cell_index": 18,
+      "line": 13,
+      "original_destination": "models/vae/ace_1.5_vae.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 0.31
+    },
+    {
+      "model_id": "3cff68fa04d46f4fab48",
+      "notebook": "Audio/ComfyUI_ACE_Step_1.5_Turbo_EN.ipynb",
+      "cell_index": 18,
+      "line": 14,
+      "original_destination": "models/text_encoders/qwen_0.6b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 1.11
+    },
+    {
+      "model_id": "bb960b71a40f2bdedf4b",
+      "notebook": "Audio/ComfyUI_ACE_Step_1.5_Turbo_EN.ipynb",
+      "cell_index": 18,
+      "line": 18,
+      "original_destination": "models/text_encoders/qwen_1.7b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 3.4
+    },
+    {
+      "model_id": "fb2bd4b57fee7add7ce9",
+      "notebook": "Audio/ComfyUI_ACE_Step_1.5_Turbo_EN.ipynb",
+      "cell_index": 18,
+      "line": 20,
+      "original_destination": "models/text_encoders/qwen_4b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 7.8
+    },
+    {
+      "model_id": "7f04dc5ef1c5e0acbfed",
+      "notebook": "Audio/ComfyUI_ACE_Step_1.5_Turbo_Only.ipynb",
+      "cell_index": 13,
+      "line": 12,
+      "original_destination": "models/diffusion_models/acestep_v1.5_turbo.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 4.46
+    },
+    {
+      "model_id": "68de634202f427bb8fb2",
+      "notebook": "Audio/ComfyUI_ACE_Step_1.5_Turbo_Only.ipynb",
+      "cell_index": 13,
+      "line": 13,
+      "original_destination": "models/vae/ace_1.5_vae.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 0.31
+    },
+    {
+      "model_id": "3cff68fa04d46f4fab48",
+      "notebook": "Audio/ComfyUI_ACE_Step_1.5_Turbo_Only.ipynb",
+      "cell_index": 13,
+      "line": 14,
+      "original_destination": "models/text_encoders/qwen_0.6b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 1.11
+    },
+    {
+      "model_id": "bb960b71a40f2bdedf4b",
+      "notebook": "Audio/ComfyUI_ACE_Step_1.5_Turbo_Only.ipynb",
+      "cell_index": 13,
+      "line": 18,
+      "original_destination": "models/text_encoders/qwen_1.7b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 3.4
+    },
+    {
+      "model_id": "fb2bd4b57fee7add7ce9",
+      "notebook": "Audio/ComfyUI_ACE_Step_1.5_Turbo_Only.ipynb",
+      "cell_index": 13,
+      "line": 20,
+      "original_destination": "models/text_encoders/qwen_4b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 7.8
+    },
+    {
+      "model_id": "7f04dc5ef1c5e0acbfed",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 14,
+      "line": 12,
+      "original_destination": "models/diffusion_models/acestep_v1.5_turbo.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 4.46
+    },
+    {
+      "model_id": "68de634202f427bb8fb2",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 14,
+      "line": 13,
+      "original_destination": "models/vae/ace_1.5_vae.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 0.31
+    },
+    {
+      "model_id": "3cff68fa04d46f4fab48",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 14,
+      "line": 14,
+      "original_destination": "models/text_encoders/qwen_0.6b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 1.11
+    },
+    {
+      "model_id": "bb960b71a40f2bdedf4b",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 14,
+      "line": 18,
+      "original_destination": "models/text_encoders/qwen_1.7b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 3.4
+    },
+    {
+      "model_id": "fb2bd4b57fee7add7ce9",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 14,
+      "line": 20,
+      "original_destination": "models/text_encoders/qwen_4b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 7.8
+    },
+    {
+      "model_id": "66294d76f359b53ddd2b",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 16,
+      "line": 12,
+      "original_destination": "models/diffusion_models/acestep_v1.5_xl_turbo_bf16.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 9.97
+    },
+    {
+      "model_id": "68de634202f427bb8fb2",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 16,
+      "line": 13,
+      "original_destination": "models/vae/ace_1.5_vae.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 0.31
+    },
+    {
+      "model_id": "3cff68fa04d46f4fab48",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 16,
+      "line": 14,
+      "original_destination": "models/text_encoders/qwen_0.6b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 1.11
+    },
+    {
+      "model_id": "bb960b71a40f2bdedf4b",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 16,
+      "line": 18,
+      "original_destination": "models/text_encoders/qwen_1.7b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 3.4
+    },
+    {
+      "model_id": "fb2bd4b57fee7add7ce9",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 16,
+      "line": 20,
+      "original_destination": "models/text_encoders/qwen_4b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 7.8
+    },
+    {
+      "model_id": "6bc9a98b30765be1547f",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 18,
+      "line": 12,
+      "original_destination": "models/diffusion_models/acestep_v1.5_xl_base_bf16.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 9.97
+    },
+    {
+      "model_id": "68de634202f427bb8fb2",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 18,
+      "line": 13,
+      "original_destination": "models/vae/ace_1.5_vae.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 0.31
+    },
+    {
+      "model_id": "3cff68fa04d46f4fab48",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 18,
+      "line": 14,
+      "original_destination": "models/text_encoders/qwen_0.6b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 1.11
+    },
+    {
+      "model_id": "bb960b71a40f2bdedf4b",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 18,
+      "line": 18,
+      "original_destination": "models/text_encoders/qwen_1.7b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 3.4
+    },
+    {
+      "model_id": "fb2bd4b57fee7add7ce9",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 18,
+      "line": 20,
+      "original_destination": "models/text_encoders/qwen_4b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 7.8
+    },
+    {
+      "model_id": "e162fc913a340d7a828b",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 20,
+      "line": 12,
+      "original_destination": "models/diffusion_models/acestep_v1.5_xl_sft_bf16.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 9.97
+    },
+    {
+      "model_id": "68de634202f427bb8fb2",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 20,
+      "line": 13,
+      "original_destination": "models/vae/ace_1.5_vae.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 0.31
+    },
+    {
+      "model_id": "3cff68fa04d46f4fab48",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 20,
+      "line": 14,
+      "original_destination": "models/text_encoders/qwen_0.6b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 1.11
+    },
+    {
+      "model_id": "bb960b71a40f2bdedf4b",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 20,
+      "line": 18,
+      "original_destination": "models/text_encoders/qwen_1.7b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 3.4
+    },
+    {
+      "model_id": "fb2bd4b57fee7add7ce9",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb",
+      "cell_index": 20,
+      "line": 20,
+      "original_destination": "models/text_encoders/qwen_4b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 7.8
+    },
+    {
+      "model_id": "7f04dc5ef1c5e0acbfed",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 14,
+      "line": 12,
+      "original_destination": "models/diffusion_models/acestep_v1.5_turbo.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 4.46
+    },
+    {
+      "model_id": "68de634202f427bb8fb2",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 14,
+      "line": 13,
+      "original_destination": "models/vae/ace_1.5_vae.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 0.31
+    },
+    {
+      "model_id": "3cff68fa04d46f4fab48",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 14,
+      "line": 14,
+      "original_destination": "models/text_encoders/qwen_0.6b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 1.11
+    },
+    {
+      "model_id": "bb960b71a40f2bdedf4b",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 14,
+      "line": 18,
+      "original_destination": "models/text_encoders/qwen_1.7b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 3.4
+    },
+    {
+      "model_id": "fb2bd4b57fee7add7ce9",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 14,
+      "line": 20,
+      "original_destination": "models/text_encoders/qwen_4b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 7.8
+    },
+    {
+      "model_id": "66294d76f359b53ddd2b",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 16,
+      "line": 12,
+      "original_destination": "models/diffusion_models/acestep_v1.5_xl_turbo_bf16.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 9.97
+    },
+    {
+      "model_id": "68de634202f427bb8fb2",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 16,
+      "line": 13,
+      "original_destination": "models/vae/ace_1.5_vae.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 0.31
+    },
+    {
+      "model_id": "3cff68fa04d46f4fab48",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 16,
+      "line": 14,
+      "original_destination": "models/text_encoders/qwen_0.6b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 1.11
+    },
+    {
+      "model_id": "bb960b71a40f2bdedf4b",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 16,
+      "line": 18,
+      "original_destination": "models/text_encoders/qwen_1.7b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 3.4
+    },
+    {
+      "model_id": "fb2bd4b57fee7add7ce9",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 16,
+      "line": 20,
+      "original_destination": "models/text_encoders/qwen_4b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 7.8
+    },
+    {
+      "model_id": "6bc9a98b30765be1547f",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 18,
+      "line": 12,
+      "original_destination": "models/diffusion_models/acestep_v1.5_xl_base_bf16.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 9.97
+    },
+    {
+      "model_id": "68de634202f427bb8fb2",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 18,
+      "line": 13,
+      "original_destination": "models/vae/ace_1.5_vae.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 0.31
+    },
+    {
+      "model_id": "3cff68fa04d46f4fab48",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 18,
+      "line": 14,
+      "original_destination": "models/text_encoders/qwen_0.6b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 1.11
+    },
+    {
+      "model_id": "bb960b71a40f2bdedf4b",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 18,
+      "line": 18,
+      "original_destination": "models/text_encoders/qwen_1.7b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 3.4
+    },
+    {
+      "model_id": "fb2bd4b57fee7add7ce9",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 18,
+      "line": 20,
+      "original_destination": "models/text_encoders/qwen_4b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 7.8
+    },
+    {
+      "model_id": "e162fc913a340d7a828b",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 20,
+      "line": 12,
+      "original_destination": "models/diffusion_models/acestep_v1.5_xl_sft_bf16.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 9.97
+    },
+    {
+      "model_id": "68de634202f427bb8fb2",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 20,
+      "line": 13,
+      "original_destination": "models/vae/ace_1.5_vae.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 0.31
+    },
+    {
+      "model_id": "3cff68fa04d46f4fab48",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 20,
+      "line": 14,
+      "original_destination": "models/text_encoders/qwen_0.6b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 1.11
+    },
+    {
+      "model_id": "bb960b71a40f2bdedf4b",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 20,
+      "line": 18,
+      "original_destination": "models/text_encoders/qwen_1.7b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 3.4
+    },
+    {
+      "model_id": "fb2bd4b57fee7add7ce9",
+      "notebook": "Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb",
+      "cell_index": 20,
+      "line": 20,
+      "original_destination": "models/text_encoders/qwen_4b_ace15.safetensors",
+      "commented_out": false,
+      "estimated_size_gb": 7.8
+    },
+    {
+      "model_id": "7f04dc5ef1c5e0acbfed",
+      "notebook": "ComfyUI_Colab_Setup_Audio.ipynb",
+      "cell_index": 15,
+      "line": 2,
+      "original_destination": "./models/diffusion_models/acestep_v1.5_turbo.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "3cff68fa04d46f4fab48",
+      "notebook": "ComfyUI_Colab_Setup_Audio.ipynb",
+      "cell_index": 17,
+      "line": 2,
+      "original_destination": "./models/text_encoders/qwen_0.6b_ace15.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "fb2bd4b57fee7add7ce9",
+      "notebook": "ComfyUI_Colab_Setup_Audio.ipynb",
+      "cell_index": 19,
+      "line": 2,
+      "original_destination": "./models/text_encoders/qwen_4b_ace15.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "68de634202f427bb8fb2",
+      "notebook": "ComfyUI_Colab_Setup_Audio.ipynb",
+      "cell_index": 21,
+      "line": 2,
+      "original_destination": "./models/vae/ace_1.5_vae.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "66294d76f359b53ddd2b",
+      "notebook": "ComfyUI_Colab_Setup_Audio.ipynb",
+      "cell_index": 23,
+      "line": 2,
+      "original_destination": "models/diffusion_models/acestep_v1.5_xl_turbo_bf16.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "fb2bd4b57fee7add7ce9",
+      "notebook": "ComfyUI_Colab_Setup_Audio.ipynb",
+      "cell_index": 23,
+      "line": 5,
+      "original_destination": "models/text_encoders/qwen_4b_ace15.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "68de634202f427bb8fb2",
+      "notebook": "ComfyUI_Colab_Setup_Audio.ipynb",
+      "cell_index": 23,
+      "line": 8,
+      "original_destination": "models/vae/ace_1.5_vae.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "6bc9a98b30765be1547f",
+      "notebook": "ComfyUI_Colab_Setup_Audio.ipynb",
+      "cell_index": 25,
+      "line": 1,
+      "original_destination": "models/diffusion_models/acestep_v1.5_xl_base_bf16.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "e162fc913a340d7a828b",
+      "notebook": "ComfyUI_Colab_Setup_Audio.ipynb",
+      "cell_index": 27,
+      "line": 1,
+      "original_destination": "models/diffusion_models/acestep_v1.5_xl_sft_bf16.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "48ec72bd8bbbc1e68d50",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 12,
+      "line": 1,
+      "original_destination": "models/checkpoints/sd_xl_base_1.0.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "248080cc5af670e10ba4",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 14,
+      "line": 1,
+      "original_destination": "models/checkpoints/sd_xl_refiner_1.0.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "0a2a3bae212816e84370",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 17,
+      "line": 1,
+      "original_destination": "models/clip_vision/clip_vision_g.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "5d3863f8ec412156b4ec",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 20,
+      "line": 1,
+      "original_destination": "models/checkpoints/v1-5-pruned-emaonly.ckpt",
+      "commented_out": true
+    },
+    {
+      "model_id": "a8b89317a2f394ddcdda",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 23,
+      "line": 1,
+      "original_destination": "models/checkpoints/v2-1_512-ema-pruned.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "85f9465a72808962672e",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 25,
+      "line": 1,
+      "original_destination": "models/checkpoints/v2-1_768-ema-pruned.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "42a169ada9acf46c03e9",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 28,
+      "line": 1,
+      "original_destination": "models/checkpoints/AbyssOrangeMix2_hard.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "ba01abd2c2223224a189",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 30,
+      "line": 1,
+      "original_destination": "models/checkpoints/AOM3A1_orangemixs.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "720834218aedca9e8e46",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 32,
+      "line": 1,
+      "original_destination": "models/checkpoints/AOM3A3_orangemixs.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "d99e4252ec16a65b5cb0",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 34,
+      "line": 1,
+      "original_destination": "models/checkpoints/anything-v3-fp16-pruned.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "5597804735081b67e5b5",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 37,
+      "line": 1,
+      "original_destination": "models/checkpoints/wd-illusion-fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "0249520d45015b514774",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 40,
+      "line": 1,
+      "original_destination": "models/checkpoints/illuminatiDiffusionV1_v11-unclip-h-fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "10aeb6f1c820b6a2f752",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 42,
+      "line": 1,
+      "original_destination": "models/checkpoints/wd-1-5-beta2-aesthetic-unclip-h-fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "6145a42aecebd0efb60e",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 45,
+      "line": 1,
+      "original_destination": "models/vae/vae-ft-mse-840000-ema-pruned.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "08df93e6d93f32f96716",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 47,
+      "line": 1,
+      "original_destination": "models/vae/orangemix.vae.pt",
+      "commented_out": true
+    },
+    {
+      "model_id": "3e3be7bfc41b0a189f91",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 49,
+      "line": 1,
+      "original_destination": "models/vae/kl-f8-anime2.ckpt",
+      "commented_out": true
+    },
+    {
+      "model_id": "4ed4f7404e769f7a1c9f",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 52,
+      "line": 1,
+      "original_destination": "./models/loras/theovercomer8sContrastFix_sd21768.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "c87cfa1fd4e5b3b46cfe",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 54,
+      "line": 1,
+      "original_destination": "./models/loras/theovercomer8sContrastFix_sd15.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "ba6c599c34e15cde3e85",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 56,
+      "line": 1,
+      "original_destination": "models/loras/sd_xl_offset_example-lora_1.0.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "11e2455952f502bea9fb",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 59,
+      "line": 1,
+      "original_destination": "models/controlnet/t2iadapter_depth_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "b665b2294cdb16b89d00",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 61,
+      "line": 1,
+      "original_destination": "models/controlnet/t2iadapter_seg_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "37dc7fdf2a33dbed46ed",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 63,
+      "line": 1,
+      "original_destination": "models/controlnet/t2iadapter_sketch_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "b4dc8222127bf121256e",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 65,
+      "line": 1,
+      "original_destination": "models/controlnet/t2iadapter_keypose_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "edfc7fc36a5fe26815d9",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 67,
+      "line": 1,
+      "original_destination": "models/controlnet/t2iadapter_openpose_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "60c4eb2d5d36fdf57b63",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 69,
+      "line": 1,
+      "original_destination": "models/controlnet/t2iadapter_color_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "3516ba9d2275e8b81519",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 71,
+      "line": 1,
+      "original_destination": "models/controlnet/t2iadapter_canny_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "8f26396a3868530c7f1e",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 74,
+      "line": 1,
+      "original_destination": "models/style_models/t2iadapter_style_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "fd8a839bb049d5356d7d",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 77,
+      "line": 1,
+      "original_destination": "./models/clip_vision/clip_vit14.bin",
+      "commented_out": true
+    },
+    {
+      "model_id": "965d062e0bbaa4b358fc",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 80,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11e_sd15_ip2p_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "121d4d73e3e1ec8ae959",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 82,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11e_sd15_shuffle_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "01ba7e736a7efd7d8056",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 84,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_canny_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "8c15198f954eac3095cd",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 86,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11f1p_sd15_depth_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "9affa996e720466391f6",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 88,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_inpaint_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "68be6db7a480d7712253",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 90,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_lineart_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "38906b1c71fc85b452b4",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 92,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_mlsd_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "4a9ee3ef1c7865857d59",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 94,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_normalbae_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "0022c7a44193d587c60a",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 96,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_openpose_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "a0a885868fa1fbad1290",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 98,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_scribble_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "a43045fc6116e8fccd3d",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 100,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_seg_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "58bd321c1e3346a51e20",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 102,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_softedge_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "48f67ba7878cced7d59f",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 104,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15s2_lineart_anime_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "414fc645bca97ef9959d",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 106,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11u_sd15_tile_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "61cdae072dd20e73e3fa",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 109,
+      "line": 1,
+      "original_destination": "models/controlnet/control-lora-canny-rank256.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "52cbdd6a1209d640a725",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 111,
+      "line": 1,
+      "original_destination": "models/controlnet/control-lora-depth-rank256.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "e0b624113ecd575ea033",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 113,
+      "line": 1,
+      "original_destination": "models/controlnet/control-lora-recolor-rank256.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "f331116cef935d136beb",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 115,
+      "line": 1,
+      "original_destination": "models/controlnet/control-lora-sketch-rank256.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "6ce21508926155a8b46c",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 118,
+      "line": 1,
+      "original_destination": "models/gligen/gligen_sd14_textbox_pruned_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "fcfa7c67db1e45987358",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 121,
+      "line": 1,
+      "original_destination": "models/upscale_models/RealESRGAN_x4plus.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "8135eda765ddf7f24509",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 123,
+      "line": 1,
+      "original_destination": "models/upscale_models/RealESRGAN_x2.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "9e31e68ccc3c1e008450",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 125,
+      "line": 1,
+      "original_destination": "models/upscale_models/RealESRGAN_x4.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "83f0a9e35013022dd49b",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 129,
+      "line": 1,
+      "original_destination": "./models/checkpoints/flux-schnell-fp8.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "a20657ae35bd703ddd5b",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 131,
+      "line": 1,
+      "original_destination": "./models/checkpoints/DreamShaper_8_pruned.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "ac1f604c6823e75659a9",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 133,
+      "line": 1,
+      "original_destination": "./models/checkpoints/sdxl-base.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "3c4d7870bcf2072e8992",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 135,
+      "line": 1,
+      "original_destination": "./models/checkpoints/realvisxl.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "b24c4884bb81f35cd4ad",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 137,
+      "line": 1,
+      "original_destination": "./models/checkpoints/juggernautxl.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "b9739c772f7edcd89987",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 140,
+      "line": 1,
+      "original_destination": "./models/checkpoints/dreamshaperxl.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "62efd3375f82d4d0eb22",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 142,
+      "line": 1,
+      "original_destination": "./models/checkpoints/playground-v25.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "da6fec47e7772b254693",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 144,
+      "line": 1,
+      "original_destination": "./models/checkpoints/sdxl-lightning-8step.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "2cf00baa8a41e2586e9d",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 146,
+      "line": 1,
+      "original_destination": "./models/checkpoints/epicrealismxl.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "6d5931fb1c538278dd10",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 148,
+      "line": 1,
+      "original_destination": "./models/checkpoints/sdxl-refiner.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "5b78d96304820124cb95",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 151,
+      "line": 1,
+      "original_destination": "./models/diffusion_models/z_image_turbo_bf16.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "5e3fdfe8dc36272e1175",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 153,
+      "line": 1,
+      "original_destination": "./models/text_encoders/qwen_3_4b.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "cf666eff76bbf698b64e",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 155,
+      "line": 1,
+      "original_destination": "./models/vae/ae.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "5c73937fdd07d7810e86",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 159,
+      "line": 2,
+      "original_destination": "./models/diffusion_models/ernie-image.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "505ea0b04b2ae0c0277e",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 161,
+      "line": 2,
+      "original_destination": "./models/text_encoders/ministral-3-3b.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "4ed5d18cfe3ba0167b24",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 163,
+      "line": 2,
+      "original_destination": "./models/text_encoders/ernie-image-prompt-enhancer.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "72739ab47d0a5b742768",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 165,
+      "line": 2,
+      "original_destination": "./models/vae/flux2-vae.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "64b648cd13d105a8948b",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 168,
+      "line": 2,
+      "original_destination": "./models/diffusion_models/z_image_turbo_int8_convrot.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "55e0cbac11a6ccf67710",
+      "notebook": "ComfyUI_Colab_Setup_Image.ipynb",
+      "cell_index": 170,
+      "line": 2,
+      "original_destination": "./models/text_encoders/qwen_3_4b_fp8_mixed.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "0a132eb8de617d4bdcc9",
+      "notebook": "ComfyUI_Colab_Setup_Video.ipynb",
+      "cell_index": 12,
+      "line": 2,
+      "original_destination": "./models/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "0a884f5a9e4afe791244",
+      "notebook": "ComfyUI_Colab_Setup_Video.ipynb",
+      "cell_index": 14,
+      "line": 2,
+      "original_destination": "./models/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "20cb093994f1acee6e19",
+      "notebook": "ComfyUI_Colab_Setup_Video.ipynb",
+      "cell_index": 16,
+      "line": 2,
+      "original_destination": "./models/vae/wan2.2_vae.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "6eb311d304a526ea209f",
+      "notebook": "ComfyUI_Colab_Setup_Video.ipynb",
+      "cell_index": 21,
+      "line": 2,
+      "original_destination": "./models/diffusion_models/ltx-2.3-22b-dev-Q3_K_S.gguf",
+      "commented_out": false
+    },
+    {
+      "model_id": "b2cb8a953bcc628f771b",
+      "notebook": "ComfyUI_Colab_Setup_Video.ipynb",
+      "cell_index": 23,
+      "line": 2,
+      "original_destination": "./models/vae/ltx-2.3-22b-dev_video_vae.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "b89930b6aefba1b0e8eb",
+      "notebook": "ComfyUI_Colab_Setup_Video.ipynb",
+      "cell_index": 25,
+      "line": 2,
+      "original_destination": "./models/vae/ltx-2.3-22b-dev_audio_vae.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "912e5c1939c792811c50",
+      "notebook": "ComfyUI_Colab_Setup_Video.ipynb",
+      "cell_index": 27,
+      "line": 2,
+      "original_destination": "./models/text_encoders/ltx-2.3-22b-dev_embeddings_connectors.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "ee5a3b6613db3d25d051",
+      "notebook": "ComfyUI_Colab_Setup_Video.ipynb",
+      "cell_index": 29,
+      "line": 2,
+      "original_destination": "./models/text_encoders/gemma-3-12b-it-qat-UD-Q4_K_XL.gguf",
+      "commented_out": false
+    },
+    {
+      "model_id": "133bdb27e4b5ac6eb0b6",
+      "notebook": "ComfyUI_Colab_Setup_Video.ipynb",
+      "cell_index": 32,
+      "line": 2,
+      "original_destination": "./models/diffusion_models/hunyuanvideo1.5_720p_t2v_fp16.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "767759adef700e8dab76",
+      "notebook": "ComfyUI_Colab_Setup_Video.ipynb",
+      "cell_index": 34,
+      "line": 2,
+      "original_destination": "./models/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "1fbd49424d73b64860f6",
+      "notebook": "ComfyUI_Colab_Setup_Video.ipynb",
+      "cell_index": 36,
+      "line": 2,
+      "original_destination": "./models/text_encoders/byt5_small_glyphxl_fp16.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "5fb7f086815bc39334ef",
+      "notebook": "ComfyUI_Colab_Setup_Video.ipynb",
+      "cell_index": 38,
+      "line": 2,
+      "original_destination": "./models/vae/hunyuanvideo15_vae_fp16.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "48ec72bd8bbbc1e68d50",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 6,
+      "original_destination": "models/checkpoints/sd_xl_base_1.0.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "248080cc5af670e10ba4",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 7,
+      "original_destination": "models/checkpoints/sd_xl_refiner_1.0.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "0a2a3bae212816e84370",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 10,
+      "original_destination": "models/clip_vision/clip_vision_g.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "5d3863f8ec412156b4ec",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 13,
+      "original_destination": "models/checkpoints/v1-5-pruned-emaonly.ckpt",
+      "commented_out": true
+    },
+    {
+      "model_id": "a8b89317a2f394ddcdda",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 16,
+      "original_destination": "models/checkpoints/v2-1_512-ema-pruned.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "85f9465a72808962672e",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 17,
+      "original_destination": "models/checkpoints/v2-1_768-ema-pruned.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "42a169ada9acf46c03e9",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 20,
+      "original_destination": "models/checkpoints/AbyssOrangeMix2_hard.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "ba01abd2c2223224a189",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 21,
+      "original_destination": "models/checkpoints/AOM3A1_orangemixs.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "720834218aedca9e8e46",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 22,
+      "original_destination": "models/checkpoints/AOM3A3_orangemixs.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "d99e4252ec16a65b5cb0",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 23,
+      "original_destination": "models/checkpoints/anything-v3-fp16-pruned.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "5597804735081b67e5b5",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 26,
+      "original_destination": "models/checkpoints/wd-illusion-fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "0249520d45015b514774",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 30,
+      "original_destination": "models/checkpoints/illuminatiDiffusionV1_v11-unclip-h-fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "10aeb6f1c820b6a2f752",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 31,
+      "original_destination": "models/checkpoints/wd-1-5-beta2-aesthetic-unclip-h-fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "6145a42aecebd0efb60e",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 35,
+      "original_destination": "models/vae/vae-ft-mse-840000-ema-pruned.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "08df93e6d93f32f96716",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 36,
+      "original_destination": "models/vae/orangemix.vae.pt",
+      "commented_out": true
+    },
+    {
+      "model_id": "3e3be7bfc41b0a189f91",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 37,
+      "original_destination": "models/vae/kl-f8-anime2.ckpt",
+      "commented_out": true
+    },
+    {
+      "model_id": "4ed4f7404e769f7a1c9f",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 41,
+      "original_destination": "./models/loras/theovercomer8sContrastFix_sd21768.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "c87cfa1fd4e5b3b46cfe",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 42,
+      "original_destination": "./models/loras/theovercomer8sContrastFix_sd15.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "ba6c599c34e15cde3e85",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 43,
+      "original_destination": "models/loras/sd_xl_offset_example-lora_1.0.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "11e2455952f502bea9fb",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 47,
+      "original_destination": "models/controlnet/t2iadapter_depth_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "b665b2294cdb16b89d00",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 48,
+      "original_destination": "models/controlnet/t2iadapter_seg_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "37dc7fdf2a33dbed46ed",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 49,
+      "original_destination": "models/controlnet/t2iadapter_sketch_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "b4dc8222127bf121256e",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 50,
+      "original_destination": "models/controlnet/t2iadapter_keypose_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "edfc7fc36a5fe26815d9",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 51,
+      "original_destination": "models/controlnet/t2iadapter_openpose_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "60c4eb2d5d36fdf57b63",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 52,
+      "original_destination": "models/controlnet/t2iadapter_color_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "3516ba9d2275e8b81519",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 53,
+      "original_destination": "models/controlnet/t2iadapter_canny_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "8f26396a3868530c7f1e",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 56,
+      "original_destination": "models/style_models/t2iadapter_style_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "fd8a839bb049d5356d7d",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 59,
+      "original_destination": "./models/clip_vision/clip_vit14.bin",
+      "commented_out": true
+    },
+    {
+      "model_id": "965d062e0bbaa4b358fc",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 63,
+      "original_destination": "models/controlnet/control_v11e_sd15_ip2p_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "121d4d73e3e1ec8ae959",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 64,
+      "original_destination": "models/controlnet/control_v11e_sd15_shuffle_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "01ba7e736a7efd7d8056",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 65,
+      "original_destination": "models/controlnet/control_v11p_sd15_canny_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "8c15198f954eac3095cd",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 66,
+      "original_destination": "models/controlnet/control_v11f1p_sd15_depth_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "9affa996e720466391f6",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 67,
+      "original_destination": "models/controlnet/control_v11p_sd15_inpaint_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "68be6db7a480d7712253",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 68,
+      "original_destination": "models/controlnet/control_v11p_sd15_lineart_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "38906b1c71fc85b452b4",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 69,
+      "original_destination": "models/controlnet/control_v11p_sd15_mlsd_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "4a9ee3ef1c7865857d59",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 70,
+      "original_destination": "models/controlnet/control_v11p_sd15_normalbae_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "0022c7a44193d587c60a",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 71,
+      "original_destination": "models/controlnet/control_v11p_sd15_openpose_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "a0a885868fa1fbad1290",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 72,
+      "original_destination": "models/controlnet/control_v11p_sd15_scribble_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "a43045fc6116e8fccd3d",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 73,
+      "original_destination": "models/controlnet/control_v11p_sd15_seg_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "58bd321c1e3346a51e20",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 74,
+      "original_destination": "models/controlnet/control_v11p_sd15_softedge_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "48f67ba7878cced7d59f",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 75,
+      "original_destination": "models/controlnet/control_v11p_sd15s2_lineart_anime_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "414fc645bca97ef9959d",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 76,
+      "original_destination": "models/controlnet/control_v11u_sd15_tile_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "61cdae072dd20e73e3fa",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 79,
+      "original_destination": "models/controlnet/control-lora-canny-rank256.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "52cbdd6a1209d640a725",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 80,
+      "original_destination": "models/controlnet/control-lora-depth-rank256.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "e0b624113ecd575ea033",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 81,
+      "original_destination": "models/controlnet/control-lora-recolor-rank256.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "f331116cef935d136beb",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 82,
+      "original_destination": "models/controlnet/control-lora-sketch-rank256.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "6ce21508926155a8b46c",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 89,
+      "original_destination": "models/gligen/gligen_sd14_textbox_pruned_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "fcfa7c67db1e45987358",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 93,
+      "original_destination": "models/upscale_models/RealESRGAN_x4plus.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "8135eda765ddf7f24509",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 94,
+      "original_destination": "models/upscale_models/RealESRGAN_x2.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "9e31e68ccc3c1e008450",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 10,
+      "line": 95,
+      "original_destination": "models/upscale_models/RealESRGAN_x4.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "83f0a9e35013022dd49b",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 12,
+      "line": 6,
+      "original_destination": "./models/checkpoints/flux-schnell-fp8.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "a20657ae35bd703ddd5b",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 12,
+      "line": 9,
+      "original_destination": "./models/checkpoints/DreamShaper_8_pruned.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "ac1f604c6823e75659a9",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 12,
+      "line": 12,
+      "original_destination": "./models/checkpoints/sdxl-base.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "3c4d7870bcf2072e8992",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 12,
+      "line": 15,
+      "original_destination": "./models/checkpoints/realvisxl.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "b24c4884bb81f35cd4ad",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 12,
+      "line": 18,
+      "original_destination": "./models/checkpoints/juggernautxl.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "b9739c772f7edcd89987",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 12,
+      "line": 27,
+      "original_destination": "./models/checkpoints/dreamshaperxl.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "62efd3375f82d4d0eb22",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 12,
+      "line": 30,
+      "original_destination": "./models/checkpoints/playground-v25.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "da6fec47e7772b254693",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 12,
+      "line": 33,
+      "original_destination": "./models/checkpoints/sdxl-lightning-8step.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "2cf00baa8a41e2586e9d",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 12,
+      "line": 36,
+      "original_destination": "./models/checkpoints/epicrealismxl.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "6d5931fb1c538278dd10",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 12,
+      "line": 39,
+      "original_destination": "./models/checkpoints/sdxl-refiner.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "5b78d96304820124cb95",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 12,
+      "line": 43,
+      "original_destination": "./models/diffusion_models/z_image_turbo_bf16.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "5e3fdfe8dc36272e1175",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 12,
+      "line": 46,
+      "original_destination": "./models/text_encoders/qwen_3_4b.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "cf666eff76bbf698b64e",
+      "notebook": "ComfyUI_Colab_Setup_v1.ipynb",
+      "cell_index": 12,
+      "line": 49,
+      "original_destination": "./models/vae/ae.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "48ec72bd8bbbc1e68d50",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 12,
+      "line": 1,
+      "original_destination": "models/checkpoints/sd_xl_base_1.0.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "248080cc5af670e10ba4",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 14,
+      "line": 1,
+      "original_destination": "models/checkpoints/sd_xl_refiner_1.0.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "0a2a3bae212816e84370",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 17,
+      "line": 1,
+      "original_destination": "models/clip_vision/clip_vision_g.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "5d3863f8ec412156b4ec",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 20,
+      "line": 1,
+      "original_destination": "models/checkpoints/v1-5-pruned-emaonly.ckpt",
+      "commented_out": true
+    },
+    {
+      "model_id": "a8b89317a2f394ddcdda",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 23,
+      "line": 1,
+      "original_destination": "models/checkpoints/v2-1_512-ema-pruned.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "85f9465a72808962672e",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 25,
+      "line": 1,
+      "original_destination": "models/checkpoints/v2-1_768-ema-pruned.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "42a169ada9acf46c03e9",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 28,
+      "line": 1,
+      "original_destination": "models/checkpoints/AbyssOrangeMix2_hard.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "ba01abd2c2223224a189",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 30,
+      "line": 1,
+      "original_destination": "models/checkpoints/AOM3A1_orangemixs.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "720834218aedca9e8e46",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 32,
+      "line": 1,
+      "original_destination": "models/checkpoints/AOM3A3_orangemixs.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "d99e4252ec16a65b5cb0",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 34,
+      "line": 1,
+      "original_destination": "models/checkpoints/anything-v3-fp16-pruned.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "5597804735081b67e5b5",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 37,
+      "line": 1,
+      "original_destination": "models/checkpoints/wd-illusion-fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "0249520d45015b514774",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 40,
+      "line": 1,
+      "original_destination": "models/checkpoints/illuminatiDiffusionV1_v11-unclip-h-fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "10aeb6f1c820b6a2f752",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 42,
+      "line": 1,
+      "original_destination": "models/checkpoints/wd-1-5-beta2-aesthetic-unclip-h-fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "6145a42aecebd0efb60e",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 45,
+      "line": 1,
+      "original_destination": "models/vae/vae-ft-mse-840000-ema-pruned.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "08df93e6d93f32f96716",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 47,
+      "line": 1,
+      "original_destination": "models/vae/orangemix.vae.pt",
+      "commented_out": true
+    },
+    {
+      "model_id": "3e3be7bfc41b0a189f91",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 49,
+      "line": 1,
+      "original_destination": "models/vae/kl-f8-anime2.ckpt",
+      "commented_out": true
+    },
+    {
+      "model_id": "4ed4f7404e769f7a1c9f",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 52,
+      "line": 1,
+      "original_destination": "./models/loras/theovercomer8sContrastFix_sd21768.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "c87cfa1fd4e5b3b46cfe",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 54,
+      "line": 1,
+      "original_destination": "./models/loras/theovercomer8sContrastFix_sd15.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "ba6c599c34e15cde3e85",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 56,
+      "line": 1,
+      "original_destination": "models/loras/sd_xl_offset_example-lora_1.0.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "11e2455952f502bea9fb",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 59,
+      "line": 1,
+      "original_destination": "models/controlnet/t2iadapter_depth_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "b665b2294cdb16b89d00",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 61,
+      "line": 1,
+      "original_destination": "models/controlnet/t2iadapter_seg_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "37dc7fdf2a33dbed46ed",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 63,
+      "line": 1,
+      "original_destination": "models/controlnet/t2iadapter_sketch_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "b4dc8222127bf121256e",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 65,
+      "line": 1,
+      "original_destination": "models/controlnet/t2iadapter_keypose_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "edfc7fc36a5fe26815d9",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 67,
+      "line": 1,
+      "original_destination": "models/controlnet/t2iadapter_openpose_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "60c4eb2d5d36fdf57b63",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 69,
+      "line": 1,
+      "original_destination": "models/controlnet/t2iadapter_color_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "3516ba9d2275e8b81519",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 71,
+      "line": 1,
+      "original_destination": "models/controlnet/t2iadapter_canny_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "8f26396a3868530c7f1e",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 74,
+      "line": 1,
+      "original_destination": "models/style_models/t2iadapter_style_sd14v1.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "fd8a839bb049d5356d7d",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 77,
+      "line": 1,
+      "original_destination": "./models/clip_vision/clip_vit14.bin",
+      "commented_out": true
+    },
+    {
+      "model_id": "965d062e0bbaa4b358fc",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 80,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11e_sd15_ip2p_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "121d4d73e3e1ec8ae959",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 82,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11e_sd15_shuffle_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "01ba7e736a7efd7d8056",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 84,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_canny_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "8c15198f954eac3095cd",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 86,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11f1p_sd15_depth_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "9affa996e720466391f6",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 88,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_inpaint_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "68be6db7a480d7712253",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 90,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_lineart_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "38906b1c71fc85b452b4",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 92,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_mlsd_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "4a9ee3ef1c7865857d59",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 94,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_normalbae_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "0022c7a44193d587c60a",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 96,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_openpose_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "a0a885868fa1fbad1290",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 98,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_scribble_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "a43045fc6116e8fccd3d",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 100,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_seg_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "58bd321c1e3346a51e20",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 102,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15_softedge_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "48f67ba7878cced7d59f",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 104,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11p_sd15s2_lineart_anime_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "414fc645bca97ef9959d",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 106,
+      "line": 1,
+      "original_destination": "models/controlnet/control_v11u_sd15_tile_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "61cdae072dd20e73e3fa",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 109,
+      "line": 1,
+      "original_destination": "models/controlnet/control-lora-canny-rank256.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "52cbdd6a1209d640a725",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 111,
+      "line": 1,
+      "original_destination": "models/controlnet/control-lora-depth-rank256.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "e0b624113ecd575ea033",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 113,
+      "line": 1,
+      "original_destination": "models/controlnet/control-lora-recolor-rank256.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "f331116cef935d136beb",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 115,
+      "line": 1,
+      "original_destination": "models/controlnet/control-lora-sketch-rank256.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "6ce21508926155a8b46c",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 118,
+      "line": 1,
+      "original_destination": "models/gligen/gligen_sd14_textbox_pruned_fp16.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "fcfa7c67db1e45987358",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 121,
+      "line": 1,
+      "original_destination": "models/upscale_models/RealESRGAN_x4plus.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "8135eda765ddf7f24509",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 123,
+      "line": 1,
+      "original_destination": "models/upscale_models/RealESRGAN_x2.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "9e31e68ccc3c1e008450",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 125,
+      "line": 1,
+      "original_destination": "models/upscale_models/RealESRGAN_x4.pth",
+      "commented_out": true
+    },
+    {
+      "model_id": "83f0a9e35013022dd49b",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 129,
+      "line": 1,
+      "original_destination": "./models/checkpoints/flux-schnell-fp8.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "a20657ae35bd703ddd5b",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 131,
+      "line": 1,
+      "original_destination": "./models/checkpoints/DreamShaper_8_pruned.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "ac1f604c6823e75659a9",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 133,
+      "line": 1,
+      "original_destination": "./models/checkpoints/sdxl-base.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "3c4d7870bcf2072e8992",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 135,
+      "line": 1,
+      "original_destination": "./models/checkpoints/realvisxl.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "b24c4884bb81f35cd4ad",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 137,
+      "line": 1,
+      "original_destination": "./models/checkpoints/juggernautxl.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "b9739c772f7edcd89987",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 140,
+      "line": 1,
+      "original_destination": "./models/checkpoints/dreamshaperxl.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "62efd3375f82d4d0eb22",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 142,
+      "line": 1,
+      "original_destination": "./models/checkpoints/playground-v25.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "da6fec47e7772b254693",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 144,
+      "line": 1,
+      "original_destination": "./models/checkpoints/sdxl-lightning-8step.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "2cf00baa8a41e2586e9d",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 146,
+      "line": 1,
+      "original_destination": "./models/checkpoints/epicrealismxl.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "6d5931fb1c538278dd10",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 148,
+      "line": 1,
+      "original_destination": "./models/checkpoints/sdxl-refiner.safetensors",
+      "commented_out": true
+    },
+    {
+      "model_id": "5b78d96304820124cb95",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 151,
+      "line": 1,
+      "original_destination": "./models/diffusion_models/z_image_turbo_bf16.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "5e3fdfe8dc36272e1175",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 153,
+      "line": 1,
+      "original_destination": "./models/text_encoders/qwen_3_4b.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "cf666eff76bbf698b64e",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 155,
+      "line": 1,
+      "original_destination": "./models/vae/ae.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "5c73937fdd07d7810e86",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 159,
+      "line": 2,
+      "original_destination": "./models/diffusion_models/ernie-image.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "505ea0b04b2ae0c0277e",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 161,
+      "line": 2,
+      "original_destination": "./models/text_encoders/ministral-3-3b.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "4ed5d18cfe3ba0167b24",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 163,
+      "line": 2,
+      "original_destination": "./models/text_encoders/ernie-image-prompt-enhancer.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "72739ab47d0a5b742768",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 165,
+      "line": 2,
+      "original_destination": "./models/vae/flux2-vae.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "7f04dc5ef1c5e0acbfed",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 168,
+      "line": 2,
+      "original_destination": "./models/diffusion_models/acestep_v1.5_turbo.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "3cff68fa04d46f4fab48",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 170,
+      "line": 2,
+      "original_destination": "./models/text_encoders/qwen_0.6b_ace15.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "fb2bd4b57fee7add7ce9",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 172,
+      "line": 2,
+      "original_destination": "./models/text_encoders/qwen_4b_ace15.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "68de634202f427bb8fb2",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 174,
+      "line": 2,
+      "original_destination": "./models/vae/ace_1.5_vae.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "64b648cd13d105a8948b",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 177,
+      "line": 2,
+      "original_destination": "./models/diffusion_models/z_image_turbo_int8_convrot.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "55e0cbac11a6ccf67710",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 179,
+      "line": 2,
+      "original_destination": "./models/text_encoders/qwen_3_4b_fp8_mixed.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "0a132eb8de617d4bdcc9",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 184,
+      "line": 2,
+      "original_destination": "./models/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "0a884f5a9e4afe791244",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 186,
+      "line": 2,
+      "original_destination": "./models/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "20cb093994f1acee6e19",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 188,
+      "line": 2,
+      "original_destination": "./models/vae/wan2.2_vae.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "6eb311d304a526ea209f",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 193,
+      "line": 2,
+      "original_destination": "./models/diffusion_models/ltx-2.3-22b-dev-Q3_K_S.gguf",
+      "commented_out": false
+    },
+    {
+      "model_id": "b2cb8a953bcc628f771b",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 195,
+      "line": 2,
+      "original_destination": "./models/vae/ltx-2.3-22b-dev_video_vae.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "b89930b6aefba1b0e8eb",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 197,
+      "line": 2,
+      "original_destination": "./models/vae/ltx-2.3-22b-dev_audio_vae.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "912e5c1939c792811c50",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 199,
+      "line": 2,
+      "original_destination": "./models/text_encoders/ltx-2.3-22b-dev_embeddings_connectors.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "ee5a3b6613db3d25d051",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 201,
+      "line": 2,
+      "original_destination": "./models/text_encoders/gemma-3-12b-it-qat-UD-Q4_K_XL.gguf",
+      "commented_out": false
+    },
+    {
+      "model_id": "133bdb27e4b5ac6eb0b6",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 204,
+      "line": 2,
+      "original_destination": "./models/diffusion_models/hunyuanvideo1.5_720p_t2v_fp16.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "767759adef700e8dab76",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 206,
+      "line": 2,
+      "original_destination": "./models/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "1fbd49424d73b64860f6",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 208,
+      "line": 2,
+      "original_destination": "./models/text_encoders/byt5_small_glyphxl_fp16.safetensors",
+      "commented_out": false
+    },
+    {
+      "model_id": "5fb7f086815bc39334ef",
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 210,
+      "line": 2,
+      "original_destination": "./models/vae/hunyuanvideo15_vae_fp16.safetensors",
+      "commented_out": false
+    }
+  ],
+  "snapshots": [
+    {
+      "notebook": "ComfyUI_Colab_Setup_Video.ipynb",
+      "cell_index": 43,
+      "line": 3,
+      "repo_id": "rhymes-ai/Allegro",
+      "local_dir": "./models/allegro",
+      "allow_patterns": [
+        "vae/*",
+        "transformer/*",
+        "text_encoder/*",
+        "tokenizer/*",
+        "model_index.json"
+      ],
+      "commented_out": false
+    },
+    {
+      "notebook": "ComfyUI_Colab_Setup_v2.ipynb",
+      "cell_index": 215,
+      "line": 3,
+      "repo_id": "rhymes-ai/Allegro",
+      "local_dir": "./models/allegro",
+      "allow_patterns": [
+        "vae/*",
+        "transformer/*",
+        "text_encoder/*",
+        "tokenizer/*",
+        "model_index.json"
+      ],
+      "commented_out": false
+    }
+  ]
+}
