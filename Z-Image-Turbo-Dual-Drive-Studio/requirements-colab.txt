@@ -1,7 +1,0 @@
-# Helper dependencies, normally already available on Colab.
-# The main notebook installs the upstream ComfyUI requirements separately.
-google-api-python-client
-google-auth
-google-auth-httplib2
-requests
-safetensors

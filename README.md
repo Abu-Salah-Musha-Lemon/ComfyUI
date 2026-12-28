@@ -1,196 +1,159 @@
-# ComfyUI Ultimate Colab Setup
+# Z-Image Turbo + LoRA — Google Colab
 
-A collection of Google Colab notebooks for setting up [ComfyUI](https://github.com/comfyanonymous/ComfyUI) and downloading selected **image**, **video**, and **audio** models. Choose the notebook that matches the task and runtime you want.
+Run Z-Image Turbo in ComfyUI with a GPU-enabled Google Colab runtime, using **temporary local storage only**. This is a standalone notebook project, not a fork of ComfyUI's core code and not the Dual Drive edition.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Abu-Salah-Musha-Lemon/ComfyUI/blob/develop/ComfyUI_Colab_Setup_v2.ipynb)
-![License](https://img.shields.io/badge/license-varies%20by%20model-lightgrey)
-![ComfyUI](https://img.shields.io/badge/ComfyUI-Compatible-blue)
-![Platform](https://img.shields.io/badge/platform-Google%20Colab-orange)
+## Quick start
 
----
+1. Open [Google Colab](https://colab.research.google.com/) and upload [Z_Image_Turbo_LoRA_Colab.ipynb](Z_Image_Turbo_LoRA_Colab.ipynb).
+2. Select **Runtime → Change runtime type → GPU**. A notebook cannot allocate a GPU on its own.
+3. Run cells 1–4 in order. Wait for each to finish.
+4. Open the ComfyUI interface when available. Load [the LoRA workflow](workflows/z_image_turbo_lora.json) using the workflow menu or drag the JSON onto the canvas.
+5. Change the prompt, size and LoRA settings, then click **Queue/Run**. Download the generated images before disconnecting.
 
-## Table of Contents
+If using a supported local ComfyUI installation instead of Colab, place the model files into the matching model directories below and load the same workflow JSON. The Colab notebook itself assumes Linux and the Colab runtime.
 
-- [Features](#features)
-- [Badge Legend](#badge-legend)
-- [Quick Start Guide](#quick-start-guide)
-- [Notebook Structure](#notebook-structure)
-- [Hardware Compatibility](#hardware-compatibility)
-- [Image Models](#image-models)
-- [Video Models](#video-models)
-- [Audio Models](#audio-models)
-- [Warnings & Known Limitations](#warnings--known-limitations)
-- [Troubleshooting](#troubleshooting)
-- [Disk Cleanup](#disk-cleanup)
-- [Optional Features](#optional-features)
-- [Credits & Licenses](#credits--licenses)
+## Requirements
 
----
+- GPU-enabled Colab runtime; a T4-class 16 GB or larger GPU is a reasonable starting point, not a guarantee of successful inference.
+- Internet access to GitHub and Hugging Face.
+- Approximately 21 GB for the downloaded models; allow **30 GB or more** of free disk space for models, packages, temporary files and output.
+- ComfyUI and its Python dependencies are installed by Cell 1. No separate requirements installation is necessary for Colab.
 
-## Features
+The notebook does not require or mount Google Drive, ask for a Hugging Face token for the public files, or upload images automatically.
 
-✅ One-click ComfyUI installation
-✅ Google Drive integration (persist models across sessions)
-✅ FLUX, SDXL, SD1.5, Pony, and ControlNet support
-✅ WAN, LTX Video, Hunyuan Video, and Allegro integration
-✅ Audio generation support (music + voice)
-✅ Automatic dependency management
-✅ Workflow guidance and built-in ComfyUI examples
-✅ Beginner-friendly, form-based cell UI
-✅ Model downloads can be selected from notebook cells — run only the models you need
+## Model files
 
----
+Source: [Comfy-Org/z_image_turbo](https://huggingface.co/Comfy-Org/z_image_turbo/tree/main/split_files).
 
-## Badge Legend
+| Component | Relative ComfyUI path | Approximate size |
+|---|---|---:|
+| Diffusion model | models/diffusion_models/z_image_turbo_bf16.safetensors | 12.31 GB |
+| Text encoder | models/text_encoders/qwen_3_4b.safetensors | 8.04 GB |
+| VAE | models/vae/ae.safetensors | 0.34 GB |
+| Distill patch LoRA | models/loras/z_image_turbo_distill_patch_lora_bf16.safetensors | 0.16 GB |
+| **Total** | | **20.85 GB** |
 
-| Badge | Meaning |
+Sizes are planning estimates, not checksums. Model weights are not included in this repository. Each public download is retried and checked for safetensors readability before being moved to its final path. This is not a cryptographic integrity check. An existing unreadable final file is left intact and reported so you can decide whether to remove it.
+
+## Notebook sections
+
+| Cell | Purpose |
 |---|---|
-| ✅ **Stable** | Well-tested, actively maintained, reliable results |
-| ⚠️ **Experimental** | Newer, less battle-tested, may need extra custom nodes, or has a shrinking community |
-| 🔥 **Heavy Model** | Large VRAM/storage footprint — plan accordingly |
-| 🆓 **Colab Free Friendly** | Realistically runs on a free-tier T4 (~15 GB VRAM) |
+| 1 | Check CUDA, clone/install ComfyUI and report the checkout commit |
+| 2 | Check free disk space, reuse readable models, download missing models |
+| 3 | Export the two embedded workflows and optionally download the LoRA graph |
+| 4 | Start ComfyUI on an available port, wait for the local API and request an access method |
+| 5 | Check the selected port and show recent server logs |
+| 6 | Stop notebook-managed processes only when explicitly enabled |
 
----
+## Workflow
 
-## Quick Start Guide
+```text
+UNETLoader → LoraLoaderModelOnly → ModelSamplingAuraFlow ─┐
+CLIPLoader → CLIPTextEncode → positive / zero-out negative ├→ KSampler
+EmptySD3LatentImage ──────────────────────────────────────┘    │
+                                                               ↓
+VAELoader ───────────────────────────────────────────────→ VAEDecode → SaveImage
+```
 
-1. **Choose a notebook** from the list below for image, video, or audio work, and select its GPU or CPU version where available.
-2. **Run setup cells in order.** Enable Google Drive persistence in the setup cell if you want models or outputs to survive a Colab reset.
-3. **Install custom nodes only when needed** by the model or workflow you plan to use.
-4. **Run the model download cells you need.** Some notebooks group several downloads in one cell; check before using “Run all.”
-5. **Run the launch cell** to start ComfyUI. Notebooks that use Cloudflare print a temporary public URL; anyone with that link can access the instance.
+The included base workflow omits the LoRA loader. The single-LoRA workflow has an initial strength of 1.0 for the original notebook's distillation patch. It is not a generic style LoRA.
 
-> New to ComfyUI? Start with **SDXL** (image) and **ACE-Step** (audio) — both are ✅ Stable and 🆓 Colab Free Friendly, so you'll get working results on the free tier before committing disk space to heavier models.
+### Starting settings
 
----
+| Parameter | Value |
+|---|---|
+| Seed | 1, fixed |
+| Width × height | 768 × 768 |
+| Batch | 1 |
+| Steps | 8 |
+| CFG | 1.0 |
+| Sampler / scheduler | res_multistep / simple |
+| Denoise | 1.0 |
+| AuraFlow shift | 3.0 |
 
-## Available Notebooks
+These are example starting values, not universal optimal settings. Try 512 × 512 if memory is limited. A fixed seed helps compare changes, but output can differ with model, settings, software or hardware changes.
 
-The repository contains separate notebooks rather than one notebook with every setup path:
+### Use your own LoRA
 
-- `ComfyUI_Colab_Setup_v2.ipynb` — general setup with image, video, and audio model sections.
-- `ComfyUI_Colab_Setup_Image.ipynb` and `ComfyUI_Colab_Setup_Video.ipynb` — focused image and video setups.
-- `ComfyUI_Colab_Setup_Audio.ipynb` — general audio setup.
-- `Audio/ComfyUI_Colab_Setup_Audio_GPU.ipynb` and `Audio/ComfyUI_Colab_Setup_Audio_CPU.ipynb` — ACE-Step and voice/TTS setup for GPU and CPU runtimes.
-- `Audio/ComfyUI_ACE_Step_1.5_Turbo_EN.ipynb` and `Audio/ComfyUI_ACE_Step_1.5_Turbo_Only.ipynb` — focused ACE-Step workflows.
+1. Upload a compatible Z-Image Turbo LoRA into `/content/ComfyUI/models/loras/` using the Colab Files panel or another authorized transfer method.
+2. Refresh ComfyUI's model list or restart the server if it does not appear.
+3. Select the file in **Load LoRA (Model Only)** and follow its model card for strength and trigger words.
+4. To use several compatible model-only LoRAs, chain loaders between UNETLoader and ModelSamplingAuraFlow. Each feeds its MODEL output into the next MODEL input. Use modest strengths initially and test one at a time. Compatibility varies.
 
-Follow the section order shown inside the notebook you choose. The available cells and model options differ between notebooks.
+## Storage and access
 
----
+- Models: `/content/ComfyUI/models/`
+- Generated images: `/content/ComfyUI/output/`
+- Exported workflows: `/content/Z_Image_Turbo_Base.json` and `/content/Z_Image_Turbo_with_LoRA.json`
+- Logs: `/content/comfyui.log` and, if enabled, `/content/cloudflared.log`
 
-## Hardware Compatibility
+Colab VM files are temporary. A new runtime can erase these files. Save important outputs before disconnecting.
 
-| GPU | VRAM | Recommended Models | Notes |
-|---|---|---|---|
-| **Colab Free (T4)** | ~15 GB | SDXL, SD1.5, Pony, Flux Schnell FP8, ACE-Step, WAN 2.2 (5B) | Reliable tier for images + audio + lightweight video. Avoid Hunyuan Video and full-precision LTX-2.3. |
-| **Colab Pro (L4)** | ~24 GB | SDXL, Flux, ControlNet stacks, WAN 2.2 (14B GGUF/FP8), LTX-2.3 (FP8) | Comfortable headroom for most single-model video workflows. |
-| **A100 (40/80 GB)** | 40–80 GB | HunyuanVideo (full), LTX-2.3 (BF16), WAN 2.2 (14B FP16), multi-model pipelines | Production-tier; can keep multiple large models loaded simultaneously. |
-| **Local NVIDIA GPU (8–12 GB)** | 8–12 GB | SD1.5, Pony (fp16), LTX-Video (2B distilled), AnimateDiff | Use `--lowvram` launch flags; expect slower generation. |
-| **Local NVIDIA GPU (16–24 GB)** | 16–24 GB | SDXL, Flux, WAN 2.2, most ControlNets, HunyuanVideo 1.5 (quantized) | Sweet spot for serious local generation across all three modalities. |
-
----
-
-## Image Models
-
-| Model | Badge | VRAM | Storage | Best Use Cases | Recommended GPU |
-|---|---|---|---|---|---|
-| **FLUX (Schnell FP8)** | ✅🆓 | ~8–12 GB | ~11 GB | Fast few-step generation — posters, mockups, thumbnails | T4 or better |
-| **SDXL Base 1.0** | ✅🆓 | ~8–10 GB | ~6.5 GB | General-purpose high-res images; foundation for most LoRAs/ControlNets | T4 or better |
-| **SD 1.5** | ✅🆓 | ~4–6 GB | ~2–4 GB | Lightweight generation, broadest community LoRA/embedding ecosystem | Any CUDA GPU |
-| **Pony Diffusion V6 XL** | ✅🆓 | ~6–8 GB | ~6.9 GB | SDXL fine-tune popular in anime/illustration/furry communities; supports both SFW and mature content depending on prompting | T4 or better |
-| **ControlNet (SD1.5 / SDXL)** | ✅🆓 | +1–3 GB on top of base checkpoint | ~700 MB–1.5 GB per model | Structural control — pose, depth, canny, sketch-to-image, inpainting | Same tier as base checkpoint |
-| **LoRA** | ✅🆓 | Negligible add-on | 50–500 MB each | Style/character fine-tuning, contrast fixes, offset-noise corrections | Same tier as base checkpoint |
-| **Upscalers (ESRGAN)** | ✅🆓 | ~2–4 GB | 65 MB each | Post-generation resolution/detail enhancement | Any CUDA GPU |
-
----
-
-## Video Models
-
-| Model | Badge | VRAM | Storage | Best Use Cases | Recommended GPU |
-|---|---|---|---|---|---|
-| **WAN 2.2 (5B TI2V)** | ✅🆓 | ~10–12 GB | ~11 GB | Reliable text/image-to-video on limited hardware; Apache 2.0 (commercial-safe) | T4 or better |
-| **WAN 2.2 (14B, GGUF/FP8)** | ✅ | ~16–24 GB (quantized) / 54–65 GB (FP16) | 14–30 GB depending on quant | Best quality/VRAM balance among the "premium" video models | L4 / RTX 4090 or better |
-| **LTX Video 2.3 (GGUF)** | ⚠️🔥 | ~11–16 GB (Q3–Q4 quant) | ~11–13 GB | Native synchronized audio+video in one pass; fastest premium video model | L4 / RTX 4090 recommended; tight on T4 |
-| **LTX Video 2.3 (FP8/BF16)** | 🔥 | 16–32 GB | 16–42 GB | Full-quality audio+video generation, production use | A100 / RTX 4090+ |
-| **Hunyuan Video 1.5** | ⚠️🔥 | ~24 GB (official), reports of 14 GB+ with aggressive quantization | ~15–20 GB | Most cinematic aesthetic — rich color, real bokeh, strong motion consistency | L4 / A100 recommended |
-| **Hunyuan Video (original 13B)** | 🔥 | 24–80 GB depending on precision | ~26–47 GB | Highest fidelity/motion realism when hardware is not a constraint | A100 / H100 |
-| **Allegro** | ⚠️ | ~12–24 GB | ~12–15 GB (diffusers format, multi-folder) | Short (6s) text-to-video clips; simpler pipeline, but less actively developed than WAN/LTX/Hunyuan in 2026 | RTX 3060 12GB or better |
-
----
-
-## Audio Models
-
-| Model | Badge | VRAM | Storage | Best Use Cases | Recommended GPU |
-|---|---|---|---|---|---|
-| **ACE-Step 1.5 (Music)** | ✅🆓 | ~6–10 GB | ~13.7 GB | Fast full-song generation from text/lyrics prompts | T4 or better |
-| **Music Models (general)** | ✅🆓 | Varies (ACE-Step is the primary supported model in this notebook) | Varies | Instrumental/song generation, backing tracks | T4 or better |
-| **Voice Models (TTS)** | ⚠️ | ~2–6 GB | Varies by engine | Text-to-speech narration, voiceovers — typically installed via a dedicated custom node (e.g. an F5-TTS or Kokoro ComfyUI node) rather than a single checkpoint download | Any CUDA GPU |
-
----
-
-## Warnings & Known Limitations
-
-> ⚠️ **Colab Free limitations**
-> Free-tier sessions disconnect after periods of inactivity and have a hard usage-time ceiling per day. Large downloads (10 GB+) can eat a meaningful chunk of your session just transferring data — download only the models you plan to use in that session.
-
-> ⚠️ **Google Drive storage usage**
-> Enabling `USE_GOOGLE_DRIVE = True` persists models across sessions but consumes your Drive quota. A full multi-model setup (image + video + audio) can easily exceed 100 GB. Check your remaining Drive space before downloading heavy models.
-
-> ⚠️ **Runtime disconnection**
-> Colab's local disk is ephemeral — anything not saved to Drive is lost on disconnect/recycle, including downloaded models. Re-run the relevant download cells after a fresh runtime unless Drive persistence is enabled.
-
-> ⚠️ **Large model downloads**
-> Video models (WAN, LTX, Hunyuan, Allegro) range from 10–47 GB. Verify free disk space with the Disk Cleanup section before starting, and prefer quantized (FP8/GGUF) variants on free-tier hardware.
-
----
+Cell 4 defaults to the Colab iframe. The optional Cloudflare Quick Tunnel is public and unauthenticated, and the URL may change; do not share it or use it with sensitive inputs or data. The notebook binds the backend to loopback. The proxy or tunnel can fail even when the local API returns HTTP 200. Use only access methods permitted by the runtime provider. Colab free-tier GPU allocation, runtime duration and interactive UI access are not guaranteed.
 
 ## Troubleshooting
 
-### CUDA Out of Memory
-- Switch to a quantized (FP8/GGUF) variant of the model instead of BF16/FP16.
-- Reduce resolution, frame count, or batch size before increasing precision.
-- Add ComfyUI launch flags: `--lowvram` or `--novram` for severely constrained GPUs.
-- Close/unload unused models between generations (ComfyUI Manager → "Free model and node cache").
+| Symptom | Action |
+|---|---|
+| No GPU / CUDA unavailable | Choose a GPU runtime; reconnect, then run Cell 1. |
+| No space left | Check local disk; free space or use a larger runtime. |
+| Download failed | Reconnect if necessary; rerun Cell 2. Readable files are reused. |
+| Existing model invalid | Verify the specific filename in the error; remove only the broken file if appropriate and rerun Cell 2. |
+| UI does not open | Run Cell 5; inspect local API status and logs. If unavailable on Colab, use a supported local or hosted runtime. |
+| Port already in use | Cell 4 chooses an available port automatically. |
+| Tunnel URL not generated | Local ComfyUI remains active if it started successfully. Review the tunnel log, or use the Colab access mode if available. |
+| CUDA out of memory | Reduce resolution and batch size, use a larger GPU or a compatible lower-memory model variant. |
+| Missing or incompatible LoRA | Verify the path and architecture; refresh ComfyUI's model list. |
+| Missing graph node / sampler | Check the current ComfyUI version and node support. |
 
-### Missing Custom Nodes
-- Open **ComfyUI Manager → Install Missing Custom Nodes** after loading a workflow with red-highlighted nodes.
-- For GGUF-format models specifically, confirm `ComfyUI-GGUF` (by city96) is installed.
-- Restart ComfyUI after installing any new custom node.
+## Repository layout
 
-### Google Drive Mount Issues
-- Re-run the Drive mount cell — Colab occasionally needs a second authorization prompt.
-- If mounting hangs, disconnect and reconnect the runtime, then retry.
-- Confirm you're signed into the correct Google account if models appear "missing" after mounting.
+```text
+Z-Image-Turbo-LoRA-Colab/
+├── Z_Image_Turbo_LoRA_Colab.ipynb
+├── README.md
+├── THIRD_PARTY.md
+├── .gitignore
+├── workflows/
+│   ├── z_image_turbo_base.json
+│   └── z_image_turbo_lora.json
+└── tests/
+    └── validate.py
+```
 
-### Model Download Failures
-- Re-run the download cell. The shared downloader writes to a temporary `.part` file, validates the result, and removes a failed temporary file; a retry starts the download again.
-- Check the Hugging Face repo hasn't renamed/moved the file (repos are occasionally reorganized).
-- Gated repos (some Civitai/HF models) may require an API token — see that model's cell notes.
+## Validation
 
-### Dependency Conflicts
-- Restart the Colab runtime after installing new custom node requirements (Python package changes often need a fresh kernel).
-- Run the Essential Dependencies cell again if a node's `pip install` step was interrupted.
-- If two custom nodes pin conflicting package versions, prioritize the more actively maintained node and check its GitHub issues for known fixes.
+Run from the project folder using Python 3:
 
----
+```bash
+python tests/validate.py
+```
 
-## Disk Cleanup
+The offline checks validate clean notebook metadata, Python syntax, workflow link types and connections, embedded/exported workflow equality, and dynamic port selection. They do not install ComfyUI, download models, perform live GPU inference or verify proxy/tunnel access. The setup follows the user's supplied Colab notebook, but the cleaned version still needs a live end-to-end Colab test. ComfyUI and model downloads point to upstream versions rather than locked releases; Cell 1 prints the installed commit.
 
-Run the disk usage check cell periodically (`!df -h` / directory size breakdown) to see what's consuming space. Remove models you're no longer actively using with `rm` before downloading new large models — Colab's local disk is limited regardless of Drive integration.
+## GitHub upload
 
----
+To keep this notebook separate from other ComfyUI projects, copy this project folder into your existing local repository. Run these commands **from the existing repository root**, not from inside the new project folder.
 
-## Optional Features
+```bash
+git status
+git fetch origin
+git branch -vv
+git log --oneline --left-right HEAD...@{upstream}
+```
 
-- **Google Drive persistence** — keep models across sessions (`USE_GOOGLE_DRIVE = True`)
-- **Cloudflare tunnel launch** — get a shareable public URL for your ComfyUI instance
-- **Workflow guidance** — use ComfyUI's built-in examples and the workflow notes in the relevant notebook
-- **Per-model toggle cells** — enable/disable individual files instead of running a giant block
+Compare uncommitted changes and remote differences first. The last command requires a configured upstream. If the current branch is clean and is the intended starting point, create a separate feature branch (or switch to an existing appropriate branch):
 
----
+```bash
+git switch -c feature/z-image-turbo-colab
+git add Z-Image-Turbo-LoRA-Colab/
+git diff --cached --stat
+git commit -m "Add documented Z-Image Turbo LoRA Colab studio"
+git push -u origin feature/z-image-turbo-colab
+```
 
-## Credits & Licenses
+Do not add model weights, logs, generated outputs or credentials. No history rewrite or force-push is needed. Review the branch before opening a pull request.
 
-This notebook downloads third-party open-weight models; **each model retains its own license** (Apache 2.0, CreativeML OpenRAIL, custom research licenses, etc.). Review the license on each model's Hugging Face/Civitai page before commercial use. This notebook itself is provided as-is for educational and personal-use setup automation.
+## Credits and licensing
 
-Model sources include: Stability AI, Black Forest Labs (FLUX), Tencent (Hunyuan Video), Alibaba (WAN), Lightricks (LTX Video), RhymesAI (Allegro), ACE-Step, Comfy-Org, and the broader open-source ComfyUI community.
+See [THIRD_PARTY.md](THIRD_PARTY.md). This project is an independent setup and workflow, not an official ComfyUI or Z-Image release. No new license is asserted for the user's notebook; the repository owner should decide the applicable license for their own work.
