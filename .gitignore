@@ -1,30 +1,31 @@
-# Python cache
-__pycache__/
-*.py[cod]
+# Personal runtime configuration and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+*client_secret*.json
+token.json
+*.pem
+*.key
+private/
+*.local.ipynb
 
-# Virtual environments
-.venv/
-venv/
-
-# Downloaded models and large files
+# Models, caches, generated content and local runtimes
 *.safetensors
 *.ckpt
 *.pt
 *.pth
-*.gguf
 *.bin
-
-# Temporary and log files
+*.gguf
 *.part
-*.tmp
 *.log
-
-# Secrets
-.env
-.env.*
-!.env.example
-
-# OS/editor files
+ComfyUI/
+models/
+output/
+outputs/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
 .DS_Store
 Thumbs.db
-.vscode/
