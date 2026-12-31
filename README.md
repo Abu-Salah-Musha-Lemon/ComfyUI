@@ -250,6 +250,6 @@ Found a bug in a download link, a missing model, or want a new section added (a 
 
 <div align="center">
 
-*Last updated: December 2026*
+*Last updated:31 December 2026*
 
 </div>
