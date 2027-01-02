@@ -1,4 +1,4 @@
-# 🎤 Personal AI Singing Studio v1.0
+# 🎤 Personal AI Singing Studio v1.2
 
 
 **বাংলা** | [English](README.en.md)
@@ -100,7 +100,7 @@ MyDrive/Personal_AI_Singing_Studio_V2/
 | Training থামাতে চান | নতুন cell-এ `!pkill -9 -f "/content/Applio"` |
 
 ## ⚠️ সীমাবদ্ধতা
-- Stop button, Resume, মোট progress bar ও Remix নেই।
+- Stop button, Resume, মোট progress bar নেই।
 - Free Colab-এ GPU ও session-এর নিশ্চয়তা নেই। Web UI ব্যবহারেও বিধিনিষেধ থাকতে পারে; [Colab FAQ](https://research.google.com/colaboratory/faq.html) দেখুন।
 - AI-এর বাংলা উচ্চারণ অস্পষ্ট হতে পারে, কণ্ঠ হুবহু মিলবে না।
 - ACE-Step-এর সর্বশেষ code নামানো হয়, তাই তাদের update-এ notebook ভাঙতে পারে।
@@ -119,3 +119,37 @@ MyDrive/Personal_AI_Singing_Studio_V2/
 - [Gradio](https://github.com/gradio-app/gradio): interface
 
 প্রতিটি tool ও model-এর নিজস্ব license ও শর্ত প্রযোজ্য।
+
+## 🆕 v1.2
+- **দুটি mode:** নিজের কণ্ঠে, অথবা শুধু ACE-Step (voice model ছাড়া)
+- গান, কণ্ঠ ও background music-এর আলাদা control, এবং **Remix**
+- Interface ও notebook-এ নির্দেশিকা: প্রস্তাবিত settings ও কণ্ঠ মিলের সীমাবদ্ধতা
+
+
+## 🧠 v1.2: ACE-Step model বাছাই
+
+| পছন্দ | কীভাবে |
+|---|---|
+| Default | কিছু বদলাতে হবে না (`acestep-v15-turbo`) |
+| অন্য official model | তালিকা থেকে বাছুন; প্রথমবার download হবে |
+| Hugging Face | `owner/model-name` বা URL দিয়ে পরিবার (turbo/sft/base) বাছুন |
+| Google Drive | Public folder link/ID, অথবা নিজের `/content/drive/MyDrive/...` path |
+
+নিরাপত্তার জন্য বাইরের উৎস থেকে শুধু `.safetensors` weight নেওয়া হয়। LoRA, XL ও diffusers format চলবে না।
+
+| সমস্যা | সমাধান |
+|---|---|
+| Drive download ব্যর্থ বা quota শেষ | নিজের Drive-এ folder-টির কপি রেখে path দিন |
+| Disk বা সময় বেশি লাগে | একটিমাত্র model ব্যবহার করুন |
+| Model মেলে না | সঠিক পরিবার বাছুন |
+| `out of memory` | turbo ব্যবহার করুন, গান ছোট রাখুন |
+| নতুন session-এ model নেই | আবার আনুন; download স্থায়ী নয় |
+
+## ✍️ বাংলা উচ্চারণ
+Lyrics লেখার আগে [বাংলা lyrics নির্দেশিকা](LYRICS_GUIDE_BN.md) পড়ুন।
+
+## 🎼 বাদ্যযন্ত্র
+[বাদ্যযন্ত্র নির্দেশিকা](INSTRUMENT_GUIDE_BN.md)
+
+## 🎵 Prompt
+[Prompt ও Genre নির্দেশিকা](PROMPT_GUIDE_BN.md)
